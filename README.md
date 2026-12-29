@@ -1,45 +1,54 @@
-# Cosmological Recombination Radiation: a falsification history
+# Cosmological recombination radiation
 
-**Scope.** This repository documents one idea and the sequence of tests that killed
-most of it. The idea was that the Earth's orbital motion imprints an annual Doppler
-modulation on the cosmological recombination radiation (CRR), and that this modulation
-— or, failing that, some other differential observable — could be turned into a
-sensitivity or robustness advantage over ordinary absolute CRR spectroscopy. Every
-number below is a linear-Fisher calculation on public spectral tables. Nothing here
-is an observation, a completed instrument design, or an absolute mission-sensitivity
-forecast. The calculations do test the *relative* viability of the annual, solar-dipole,
-monopole, and frequency-differenced routes under their stated assumptions.
+[![DOI](https://zenodo.org/badge/1328190647.svg)](https://zenodo.org/badge/latestdoi/1328190647)
+[Download the v1.0.0 ZIP](https://github.com/Riku-Tono/crr/releases/download/v1.0.0/crr-v1.0.0.zip) · [Reproduction guide](REPRODUCIBILITY.md) · [Citation](CITATION.cff)
 
----
+**Can Earth's orbital motion make cosmological recombination radiation (CRR) easier to measure?**
+In the model tested here, the annual Doppler signal reaches only **8.05%** of
+the solar dipole's signal-to-noise ratio when both channels receive the same
+treatment. A separate test asks whether differencing neighboring frequency
+channels can reduce systematic bias. A large improvement for one idealized gain
+error disappeared in the preregistered instrument test.
 
-## 0. Short conclusion
+This repository contains six rounds of linear Fisher analysis based on public
+CosmoSpec and CRRfast spectra. The results compare measurement strategies under
+specified assumptions. Sky observations and end-to-end instrument simulations
+are outside the scope of this study.
 
-1. **CRR itself is not falsified.** Its spectrum is a public-model input here; no sky
-   data test its existence. This work rejects or constrains particular proposed
-   measurement advantages, not CRR as a physical signal.
-2. **The annual (orbital) term is rejected as a sensitivity booster.** Under equal
-   treatment it carries exactly `beta_earth/beta_sun = 0.0805` of the solar-dipole
-   signal — a factor 12.42 in amplitude noise, ~154 in exposure. It survives only as a
-   time-dependent auxiliary consistency parameter.
-3. **The solar CRR dipole is rejected as a better channel than the CRR monopole.**
-   Total-signal detection would need ~297–486× lower effective noise; under equal
-   smooth-foreground marginalization the five-parameter requirement is ~48–104×.
-4. **A conditional survival window of ~4.8–13× exists** only when the monopole is
-   handicapped with far more nuisance freedom than the dipole. That is a statement
-   about a covariance asymmetry, not evidence that any real instrument supplies it.
-5. **Frequency-space differencing (FSD) is not an independent verifier.** Applied to
-   the same channels it costs 0.7–5.8% in statistical error and, by the data-processing
-   inequality, cannot add information.
-6. **The one qualified survivor — a 14.0× bias reduction on `omega_cdm` — did not
-   generalize.** Against a preregistered PIXIE-like gain/bandpass basis (47 shapes),
-   0 of 43 material templates reached the tenfold threshold; the worst case made the
-   bias 1.77× *worse*.
-7. **Net result:** the factor 14 was a shape-specific near-cancellation of one
-   idealized logarithmic gain slope, not a robust property of the preregistered,
-   physically anchored PIXIE-like FTS basis tested here.
+## Reproduce the results
 
-The tombstone metaphor used during the work is retained only here. Everything below
-is stated as auditable calculation.
+Extract either the GitHub release ZIP or the Zenodo archive. In a clean Python
+environment, open the directory containing `verify_package.py` and run
+
+```sh
+python -m pip install -r requirements.txt
+python -B -X utf8 verify_package.py
+```
+
+The verifier checks the file hashes, runs **18 tests** and compares **five**
+fresh calculations with the saved JSON records. A successful run ends with
+`PACKAGE VERIFICATION: PASS`. See [setup and comparison rules](REPRODUCIBILITY.md)
+for the reference Windows environment and separate commands for each analysis.
+
+## Main findings
+
+1. **Annual modulation.** Matching the solar dipole would require 12.42 times
+   lower effective amplitude noise or about 154 times as much independent
+   exposure at fixed white noise. The known annual phase may still help test
+   consistency in a time-dependent analysis.
+2. **Solar dipole.** Matching the monopole requires a 297–486-fold improvement
+   in effective noise for total-signal detection. With equal degree-6 foreground
+   models, the five parameter estimates require factors of 48–104. Giving the
+   monopole many more nuisance parameters reduces the requirement to 4.8–13.4
+   in the two bands between 20 and 600 GHz. Whether an instrument provides
+   that difference remains open.
+3. **Frequency-space differencing (FSD).** Forming adjacent differences from the
+   same measurements increases marginalized standard errors by 0.68–5.77%.
+   The resulting estimates are correlated with the originals.
+4. **Systematic bias.** A logarithmic gain slope gives a 14-fold reduction in
+   standardized `omega_cdm` bias. Among 47 preregistered PIXIE-like templates, 43 met the
+   materiality criterion. **None of those 43** reached a tenfold reduction.
+   In the worst case the absolute standardized bias increased by a factor of 1.77.
 
 ---
 
@@ -69,7 +78,7 @@ promising before the amplitudes were put in.
 | Earth orbital (annual) modulation | 29.78 km/s | `9.933539e-5` | `beta_earth / sqrt(3)` |
 
 `1/sqrt(3)` is the full-sky RMS of `vhat · nhat` under uniform coverage. The ratio
-`beta_earth/beta_sun = 0.08052566` is the single number that governs Section 3.
+`beta_earth/beta_sun ≈ 0.08052566` is the single number that governs Section 3.
 
 The attraction of the annual term was never its amplitude. It was that the modulation
 is *periodic and phase-known*, so in principle it could ride above slowly varying
@@ -80,16 +89,15 @@ is plausibly large enough to overcome a factor of 12.42 in amplitude.
 
 ## 2. Chronology of the investigation
 
-Each row is one falsification round. "Escape route" is the loophole that survived that
-round and became the next round's target.
+Each row records one comparison and the question it raised for the next round.
 
-| # | Question | What was frozen | Result | Verdict | Escape route left open |
+| # | Question | What was frozen | Result | Verdict | Next question |
 |---|---|---|---|---|---|
-| 1 | Can annual CRR modulation be a detection channel? | CosmoSpec `DI_CRR.dat`, equal white noise, `D = 3S - dS/dln nu`, smooth Chebyshev + `dB/dT` nuisance | annual/solar S/N `= 0.0805` exactly, under any symmetric nuisance treatment | **Rejected** as a sensitivity booster | annual term as a *consistency* parameter under a time-domain systematics model |
+| 1 | Can annual CRR modulation be a detection channel? | CosmoSpec `DI_CRR.dat`, equal white noise, `D = 3S - dS/dln nu`, smooth Chebyshev + `dB/dT` nuisance | annual/solar S/N `≈ 0.0805`, under any symmetric nuisance treatment | **Rejected** as a sensitivity booster | annual term as a *consistency* parameter under a time-domain systematics model |
 | 2 | Then is the (much larger) solar CRR dipole better than the monopole? | CRRfast `table_Taylor_coeff_1.dat`, 5 log responses, 3 bands, degree-6 nuisance both sides | 297–486× noise advantage needed for total signal; 47.8–104.1× for the 5 parameters | **Rejected** at equal treatment | asymmetric nuisance: what if absolute spectroscopy loses more smooth modes? |
 | 3 | Does the asymmetric case create a real window? | monopole degree 20 vs dipole degree 1 | 4.80–13.37× required in 20–600 GHz — no longer hundreds | **Conditionally alive**, mathematically | must be produced by a real covariance, not stipulated |
 | 4 | Is "differential" architecture itself the advantage? | 20–600 GHz, 5 GHz bins, 116 channels, 10 foreground modes, exact `C_FSD = D C D^T` | `Q = sigma_mono/sigma_FSD = 0.945–0.993`, all `< 1` | **Rejected** as an information gain | FSD as a *bias*-robustness tool rather than a variance tool |
-| 5 | Does FSD reduce systematic bias tenfold at ≤10% variance cost? | same grid; 8 named systematic templates | one non-tuned hit: `omega_cdm` × frequency-dependent CMB log gain slope, `R = 14.00`, penalty 1.45% | **One qualified survivor** | is the 14 generic, or specific to that idealized shape? |
+| 5 | Does FSD reduce systematic bias tenfold at ≤10% standard-error cost? | same grid; 8 named systematic templates | one non-tuned hit: `omega_cdm` × frequency-dependent CMB log gain slope, `R = 14.00`, penalty 1.45% | **One qualified survivor** | is the 14 generic, or specific to that idealized shape? |
 | 6 | Does it survive a concrete PIXIE-like FTS error basis? | `INSTRUMENT_BASIS_PREREGISTRATION.md` frozen before any result; 47 shapes | old 14.0045 reproduced in the same run; 0/43 material templates reached `R >= 10`; min `R = 0.5659` | **Rejected** | none stated for the tenfold claim |
 
 ---
@@ -130,7 +138,7 @@ coverage and covariance.
 Under symmetric nuisance treatment the ratio is *exactly* the velocity ratio:
 
 ```
-(annual S/N) / (solar S/N) = beta_earth / beta_sun = 0.0805256611
+(annual S/N) / (solar S/N) = beta_earth / beta_sun ≈ 0.0805256611
 ```
 
 verified to `1e-12` in `results.json` for both bands and both symmetric cases. This is
@@ -153,7 +161,7 @@ foreground prescription.
 
 ### 3.5 Verdict
 
-The annual term is dead as a generic sensitivity amplifier. It remains formally valid
+The annual term offers no general sensitivity gain in this model. It remains useful in principle
 as a **time-dependent auxiliary consistency parameter** — a phase-locked null test —
 for an experiment that can demonstrate the order-of-magnitude covariance advantage in
 its own time-ordered systematics model. No such model is supplied here.
@@ -215,17 +223,14 @@ Monopole nuisance degree 20 (rank 21–22) versus dipole degree 1 (rank 3):
 Over 20–600 GHz the requirement falls to **4.80–13.37**. (`SOLAR_DIPOLE_SURVIVAL.md`
 rounds this to "5–13"; the JSON floor is 4.7968 for `omega_b` at 20–100 GHz.)
 
-**Read this correctly.** It says: *if* absolute spectroscopy loses far more smooth
-spectral modes than differential dipole spectroscopy does, the kinematic channel
-becomes less hopeless than raw `beta` suppression suggests. It does not say the dipole
-wins, and it supplies no evidence that a real instrument produces that covariance
-asymmetry. It is an existence result about a matrix, obtained by handicapping one side.
+The smaller ratios depend on assigning many more smooth spectral modes to the
+monopole. A real instrument would have to demonstrate this covariance asymmetry.
 
 ---
 
 ## 5. "Absolute" spectroscopy versus frequency-space differencing
 
-**Source:** `DIFFERENTIAL_SPECTROSCOPY_AUDIT.md`, `bias_transfer_results.json`.
+**Source:** `DIFFERENTIAL_SPECTROSCOPY_AUDIT.md`, `differential_survival_results.json`, `bias_transfer_results.json`.
 
 ### 5.1 The false dichotomy
 
@@ -250,7 +255,7 @@ If FSD is formed by post-processing the same channels, `y = D x` with `D` the
 adjacent-difference operator, then the correct covariance is
 
 ```
-C_FSD = D C D^T          (dense, with off-diagonal correlations)
+C_FSD = D C D^T          (tridiagonal for independent white channel noise)
 ```
 
 Treating differenced channels as independent is the error that manufactures a fake
@@ -265,22 +270,27 @@ advantage. With the exact covariance, the error ratio `Q = sigma_mono/sigma_FSD`
 | `omega_cdm` | 0.986 | 1.01454 (+1.45%) |
 | `N_eff` | 0.993 | 1.00682 (+0.68%) |
 
-All `Q < 1`, as the data-processing inequality requires. **Post-processing cannot
+Data processing requires `Q <= 1`. Here all five values are strictly below one. **Post-processing cannot
 create information**, and same-data FSD is therefore not an independent replication
 channel. The five-parameter statistical cost is **0.68%–5.77%**.
 
 ### 5.3 When could hardware FSD win?
 
-Only if the hardware difference cancels a *monopole-only* systematic floor comparable
-to or larger than white noise. Granting FSD perfect cancellation and zero extra cost:
+The hardware comparison assumes perfect cancellation of a monopole-only
+residual with no extra noise or hardware cost. The amplitude `s` is measured
+in units of the per-channel white-noise standard deviation. Each threshold
+is the first sampled point that meets the target on a grid of zero and 181
+logarithmically spaced amplitudes from `10^-3` to `10^6`.
 
-- five smooth calibrator/thermal modes: `Q` saturates at 1.06–1.42 even as the
-  residual amplitude `s -> infinity`; never reaches 5.
-- plus twelve spectral-ripple modes: `Q` saturates at 1.97–4.58; still never 5.
-- 39 independent coherent modes: `Q` reaches 5 only at `s ≈ 7–40`, i.e. a badly failed
-  spectrometer whose coherent residual eigenmodes are many times its white noise.
-- an uncorrelated monopole-only floor reaches `Q = 5` at ≈5–5.6× white noise and
-  `Q = 13` at ≈14×.
+| Monopole residual model | Range of `Q` at `s = 10^6` | First sampled `s` with `Q >= 5` |
+|---|---:|---:|
+| Five smooth calibrator and thermal modes | 1.06–1.42 | No crossing |
+| Smooth modes plus 12 ripple modes | 1.97–4.58 | No crossing |
+| Flexible degree-20 model, 24 independent modes | 1.78–4.62 | No crossing |
+| Flexible degree-40 model, 39 independent modes | 5.32–16.00 | 7.08–39.81 |
+
+With an uncorrelated monopole-only floor, the first sampled crossings are
+5.01–5.62 times the white noise for `Q >= 5` and 14.13 times for `Q >= 13`.
 
 These hardware-FSD thresholds are numerically similar to the 4.8–13.37 solar-dipole
 survival window in Section 4.4, but they are **not the same calculation**. Section 4.4
@@ -289,7 +299,7 @@ asymmetric nuisance models. This section asks how large a monopole-only hardware
 must be before an optimistically perfect FSD channel wins. Both expose demanding
 covariance asymmetries, but one must not be used as a derivation of the other.
 
-The saturation values and mode counts above were re-checked against
+The finite-grid endpoint values and mode counts above were re-checked against
 `differential_survival_results.json` in the complete directory. Published PIXIE-like
 simulations place residual systematics at a few percent of white noise or below, so the
 large-floor regime assumed by the optimistic hardware scan is not demonstrated.
@@ -299,23 +309,24 @@ simplicity choice — **not** as a demonstrated 5–13× sensitivity booster.
 
 ---
 
-## 6. The bias-transfer map: one qualified survivor
+## 6. Bias transfer for individual systematic errors
 
 **Source:** `BIAS_TRANSFER_MAP.md`, `bias_transfer_results.json`.
 
-Having lost the variance argument, the remaining hypothesis was narrower: FSD might be
-worth its ~1–6% variance penalty if it *cancels systematic bias* by an order of
-magnitude. The test propagates each systematic template through both analyses and
-reports the signed parameter bias per unit error, plus
+Could FSD reduce systematic bias by a factor of ten while keeping the increase
+in statistical error below 10%? The analysis propagates each template through
+both estimators and expresses the signed parameter shift per unit error in
+units of each estimator’s own marginalized standard error. The reduction
+factor compares the magnitudes of these standardized biases.
 
 ```
-R = | bias_mono / bias_FSD |
+R = abs((delta_p_mono / sigma_mono) / (delta_p_FSD / sigma_FSD))
 ```
 
-Pre-declared success rule: `sigma_FSD/sigma_mono <= 1.1`, material monopole bias
+The preregistered instrument test requires `sigma_FSD/sigma_mono <= 1.1`, absolute monopole bias
 `>= 0.01 sigma` per stated unit, and `R >= 10`.
 
-### 6.1 The hit
+### 6.1 Logarithmic gain slope
 
 | Quantity | Value |
 |---|---|
@@ -338,7 +349,7 @@ proportional gain or band-centre errors). A frequency-independent offset is anni
 algebraically by differencing, but its monopole projection fell below the pre-declared
 materiality threshold at 1 Jy/sr, so it was not counted.
 
-### 6.3 The ripple scan is not a survivor
+### 6.3 Post-selection in the ripple scan
 
 A period/phase scan found very large cancellations (`R` up to 3141 for `omega_b`, 550
 for `Y_p`). **These are not counted.** Each maximum was selected after scanning 48
@@ -380,7 +391,7 @@ logarithmic slope was declared a reference case, outside the pass/fail set.
 | Family | Physical anchor | Fixed range | Shapes |
 |---|---|---|---:|
 | Differential-blackbody calibration curvature | fractional `T`-derivative of `dB_nu/dT` | 2.720–2.730 K, 21 states (the ±5 mK calibration excursion) | 21 |
-| Single-pole detector/readout response | `d/dtau` of `|H| = [1+(2 pi f tau)^2]^(-1/2)`, mirror phase velocity 4 mm/s | `tau = 1…20 ms` (7 ms nominal) | 20 |
+| Single-pole detector/readout response | `d ln(abs(H)) / d ln(tau)` with `abs(H) = [1+(2 pi f tau)^2]^(-1/2)`, mirror phase velocity 4 mm/s | `tau = 1…20 ms` (7 ms nominal) | 20 |
 | Frequency metrology | global multiplicative scale (`delta nu = ppm × nu`) and additive zero point (`1 MHz`) | — | 2 |
 | FTS apodization | `W(x) = (1-x^4)^2`, `x = z/Z`, perturbed by even Legendre modes | `P2, P4, P6, P8`; 4097 phase-delay samples | 4 |
 | | | **Total** | **47** |
@@ -390,12 +401,11 @@ imaginary/antisymmetric Fourier channel and are separately jackknifed.
 
 ### 7.3 Outcome for `omega_cdm`
 
-The old idealized slope **was reproduced inside the same run** at `R = 14.0045`,
-confirming that nothing in the pipeline changed. Against the preregistered basis:
+The old idealized slope **was reproduced inside the same run** at `R = 14.0045`. Against the preregistered basis:
 
 | Statistic | Value |
 |---|---|
-| Material templates (mono bias `>= 0.01 sigma`) | **43 / 47** |
+| Material templates (absolute mono bias `>= 0.01 sigma`) | **43 / 47** |
 | Templates with `R >= 10` | **0 / 43** (0 / 47) |
 | minimum `R` | **0.56585** |
 | median `R` | **1.13148** |
@@ -421,7 +431,7 @@ Lowest even apodization perturbation, `W -> W(1 + epsilon P2)`:
 | Monopole | `-0.42293 sigma` |
 | FSD | `-0.74742 sigma` |
 
-`R = 0.56585`: **FSD makes the absolute bias 1.77× larger.** The best apodization mode
+`R = 0.56585`: **FSD makes the absolute standardized bias 1.77× larger.** The best apodization mode
 `P8` reaches only 1.70874. The global frequency-scale error is also slightly worse under
 FSD (`R = 0.91784`); the frequency zero point improves by only 1.458×.
 
@@ -436,12 +446,9 @@ only.)
 
 ### 7.6 Final verdict
 
-> The factor 14 was a shape-specific near-cancellation belonging to the logarithmic
-> gain slope, not a robust tenfold bias projection over the error space of a concrete
-> preregistered, physically anchored PIXIE-like FTS basis used in this forecast.
-
-The 1.45% variance penalty remains real; there is no longer an order-of-magnitude bias
-rejection to buy with it.
+The logarithmic gain slope produces a near-cancellation specific to its
+spectral shape. None of the 43 material templates supports a tenfold bias
+reduction. The `omega_cdm` standard error increases by 1.45%.
 
 ---
 
@@ -450,7 +457,7 @@ rejection to buy with it.
 ### Claimable (as calculation, within the stated model)
 
 - Under symmetric nuisance treatment, the annual/solar CRR Doppler S/N ratio is exactly
-  `beta_earth/beta_sun = 0.0805257`, verified to `1e-12`.
+  `beta_earth/beta_sun ≈ 0.0805257`, verified to `1e-12`.
 - Total-CRR solar-dipole detection in this setup requires 297–486× lower effective
   dipole noise; the five-parameter requirement under equal degree-6 nuisance is
   47.8–104.1×.
@@ -466,7 +473,7 @@ rejection to buy with it.
 
 ### Not claimable
 
-- **No CRR detection.** No data were analysed; CRR spectra are model inputs.
+- **No CRR detection.** The CRR spectra are model inputs. No sky data were analysed.
 - **No instrument was designed**, and no mission sensitivity was forecast. The
   equal-white-noise Fisher normalization is not a noise budget: the `ppm` and `MHz`
   values at a given `sigma` threshold must not be read as requirements. The primary
@@ -503,46 +510,37 @@ rejection to buy with it.
 
 | File | Round | Contents |
 |---|---|---|
-| `annual_crr_fisher.py` | 1 | Fisher/projection code for the three symmetry channels |
-| `results.json` | 1 | annual/solar/monopole ratios, both bands, four nuisance cases, overfit crossover |
-| `DEATH_CERTIFICATE.md` | 1 | conditional rejection of the annual channel |
-| `solar_crr_parameter_fisher.py` | 2–3 | five-parameter solar-dipole versus monopole Fisher calculation |
-| `solar_parameter_results.json` | 2–3 | three bands × four cases × five parameters |
-| `SOLAR_DIPOLE_SURVIVAL.md` | 2–3 | dipole-vs-monopole verdict and survival window |
-| `differential_spectroscopy_survival.py` | 4 | exact same-data FSD ceiling and optimistic hardware-FSD scans |
-| `differential_survival_results.json` | 4 | mode counts, saturation values, and threshold scans |
-| `DIFFERENTIAL_SPECTROSCOPY_AUDIT.md` | 4 | architecture taxonomy, `Q` ceiling, hardware-FSD scans |
-| `bias_transfer_map.py` | 5 | named-systematic bias transfer and ripple scan |
-| `bias_transfer_results.json` | 5 | 8 named systematics, ripple scan, `sigma_FSD/sigma_mono` |
-| `BIAS_TRANSFER_MAP.md` | 5 | the qualified `R = 14.00` survivor |
-| `INSTRUMENT_BASIS_PREREGISTRATION.md` | 6 | frozen question, basis, and decision rule |
-| `instrument_basis_audit.py` | 6 | preregistered PIXIE-like error-basis calculation |
-| `instrument_basis_results.json` | 6 | all 47 template-level results, family and overall summaries |
-| `INSTRUMENT_BASIS_AUDIT.md` | 6 | final rejection |
+| [`annual_crr_fisher.py`](annual_crr_fisher.py) | 1 | Fisher/projection code for the three symmetry channels |
+| [`results.json`](results.json) | 1 | annual/solar/monopole ratios, both bands, four nuisance cases, overfit crossover |
+| [`DEATH_CERTIFICATE.md`](DEATH_CERTIFICATE.md) | 1 | conditional rejection of the annual channel |
+| [`solar_crr_parameter_fisher.py`](solar_crr_parameter_fisher.py) | 2–3 | five-parameter solar-dipole versus monopole Fisher calculation |
+| [`solar_parameter_results.json`](solar_parameter_results.json) | 2–3 | three bands × four cases × five parameters |
+| [`SOLAR_DIPOLE_SURVIVAL.md`](SOLAR_DIPOLE_SURVIVAL.md) | 2–3 | dipole-vs-monopole verdict and survival window |
+| [`differential_spectroscopy_survival.py`](differential_spectroscopy_survival.py) | 4 | exact same-data FSD ceiling and optimistic hardware-FSD scans |
+| [`differential_survival_results.json`](differential_survival_results.json) | 4 | mode counts, endpoint values, and threshold scans |
+| [`DIFFERENTIAL_SPECTROSCOPY_AUDIT.md`](DIFFERENTIAL_SPECTROSCOPY_AUDIT.md) | 4 | architecture taxonomy, `Q` ceiling, hardware-FSD scans |
+| [`bias_transfer_map.py`](bias_transfer_map.py) | 5 | named-systematic bias transfer and ripple scan |
+| [`bias_transfer_results.json`](bias_transfer_results.json) | 5 | 8 named systematics, ripple scan, `sigma_FSD/sigma_mono` |
+| [`BIAS_TRANSFER_MAP.md`](BIAS_TRANSFER_MAP.md) | 5 | the qualified `R = 14.00` survivor |
+| [`INSTRUMENT_BASIS_PREREGISTRATION.md`](INSTRUMENT_BASIS_PREREGISTRATION.md) | 6 | frozen question, basis, and decision rule |
+| [`instrument_basis_audit.py`](instrument_basis_audit.py) | 6 | preregistered PIXIE-like error-basis calculation |
+| [`instrument_basis_results.json`](instrument_basis_results.json) | 6 | all 47 template-level results, family and overall summaries |
+| [`INSTRUMENT_BASIS_AUDIT.md`](INSTRUMENT_BASIS_AUDIT.md) | 6 | final rejection |
 | `test_*.py` | all | 18 tests covering the five calculation stages |
-| `DI_CRR.dat` | input | public CosmoSpec standard-spectrum input for round 1 |
-| `CRRfast_reference/CRRfast-main/CRRfast/table_Taylor_coeff_1.dat` | input | public five-response CRRfast Taylor table for rounds 2–6 |
+| [`DI_CRR.dat`](DI_CRR.dat) | input | public CosmoSpec standard-spectrum input for round 1 |
+| [`CRRfast_reference/CRRfast-main/CRRfast/table_Taylor_coeff_1.dat`](CRRfast_reference/CRRfast-main/CRRfast/table_Taylor_coeff_1.dat) | input | public five-response CRRfast Taylor table for rounds 2–6 |
 
-All inputs, scripts, JSON records, and tests required for the fixed calculations are
-present in this directory. `CRRfast_reference.zip` is retained as the downloaded source
-archive; the extracted Taylor table above is the file actually read by the calculations.
+The package includes the required Taylor table and the
+[upstream CRRfast notes](CRRfast_reference/CRRfast-main/README.md).
+All five scripts read the packaged tables directly.
 
-### 9.2 Original reproduction commands (as recorded by each round)
+### 9.2 Reproduction and checksums
 
-```powershell
-python -m unittest -v
-python annual_crr_fisher.py --output results.json
-python solar_crr_parameter_fisher.py --output solar_parameter_results.json
-python differential_spectroscopy_survival.py --output differential_survival_results.json
-python bias_transfer_map.py --output bias_transfer_results.json
-python instrument_basis_audit.py --output instrument_basis_results.json
-```
-
-Historical test counts were 11 passing at the bias-transfer round and 18 passing at the
-instrument-basis round. The final README audit re-ran the current complete 18-test suite
-successfully (including reproduction of the old factor 14, exact differenced covariance,
-fixed template counts, and apodization quadrature convergence — 4097 vs 8193 phase-delay
-samples agree to `1e-6` relative).
+Run `python -B -X utf8 verify_package.py` from the extracted directory after
+[installing dependencies](REPRODUCIBILITY.md). The verifier compares the files
+with [the SHA-256 manifest](MANIFEST_SHA256.txt) and uses temporary outputs
+to preserve the reference records. The guide also lists individual commands
+for saving a separate set of results.
 
 ### 9.3 Numerical discrepancies between reports and records
 
@@ -553,17 +551,24 @@ Where a Markdown report and a JSON record disagree, **the JSON is authoritative*
    20–100 GHz). "5–13" is a rounded restatement.
 2. `DEATH_CERTIFICATE.md`'s table omits the `annual_favored_12_vs_3` case, which is
    present in `results.json`; it is restored in §3.2 above.
-3. The idealized-slope `R` differs in the 12th significant digit between
+3. The idealized-slope `R` differs beyond 12 significant digits between
    `bias_transfer_results.json` (14.004544824908427) and
    `instrument_basis_results.json` (14.00454482490506) — floating-point path
    differences, not a change of result. Both are quoted as 14.0045.
-4. `BIAS_TRANSFER_MAP.md` reports the statistical penalty as "below 5.8%"; the exact
-   maximum is 5.7701% (`Y_p`).
+4. `BIAS_TRANSFER_MAP.md` reports the statistical penalty as "below 5.8%"; the
+   maximum rounds to 5.7701% (`Y_p`).
 
 ### 9.4 Primary sources
 
-- CRR spectra and parameter responses: public **CosmoSpec** output (`DI_CRR.dat`) and
-  the public **CRRfast** Taylor table (`table_Taylor_coeff_1.dat`).
+Please cite the sources of the two input tables alongside this software.
+
+- The `DI_CRR.dat` header credits the CosmoSpec calculation by
+  [Chluba & Ali-Haïmoud (2016)](https://arxiv.org/abs/1510.03877)
+  and [Chluba (2016)](https://arxiv.org/abs/1603.02496).
+- The CRRfast Taylor table is described by
+  [Lucca et al. (2023)](https://arxiv.org/abs/2306.08085).
+  Its [upstream README](CRRfast_reference/CRRfast-main/README.md)
+  requests citation of both the CRRfast and CosmoSpec papers.
 - PIXIE device facts used to build the preregistered basis (±5 mK blackbody calibration
   excursion, 4 mm/s mirror phase velocity, ~7 ms detector time constant,
   `W(x) = (1-x^4)^2` apodization): the PIXIE calibration paper,
@@ -572,48 +577,15 @@ Where a Markdown report and a JSON record disagree, **the JSON is authoritative*
 
 ---
 
-## 10. Verification performed for this README
+## 10. Release verification
 
-The final audit used the complete local analysis directory. It did not overwrite the
-reference JSON records. Each calculation was re-run to a separate temporary directory:
+With CPython 3.14.5, NumPy 2.5.0 and SciPy 1.18.0 on Windows x64, all 18
+tests passed. The five regenerated JSON records matched the reference
+values exactly after excluding the elapsed time in `results.json`.
+The tests cover input dimensions, nuisance projection, differenced covariance,
+the idealized gain slope, the preregistered template count and the convergence
+of the apodization calculation at 4,097 and 8,193 samples.
 
-```powershell
-python annual_crr_fisher.py --output <temp>/results.json
-python solar_crr_parameter_fisher.py --output <temp>/solar_parameter_results.json
-python differential_spectroscopy_survival.py --output <temp>/differential_survival_results.json
-python bias_transfer_map.py --output <temp>/bias_transfer_results.json
-python instrument_basis_audit.py --output <temp>/instrument_basis_results.json
-python -m unittest -v
-```
-
-### 10.1 Full calculation reproduction
-
-| Re-run record | Comparison with reference record |
-|---|---|
-| `results.json` | all scientific fields and values identical; only `runtime_seconds` changed (0.180 s recorded versus 0.512 s in the re-run) |
-| `solar_parameter_results.json` | byte-for-byte SHA-256 match |
-| `differential_survival_results.json` | byte-for-byte SHA-256 match |
-| `bias_transfer_results.json` | byte-for-byte SHA-256 match |
-| `instrument_basis_results.json` | byte-for-byte SHA-256 match |
-
-The current full test suite passed **18/18** in 1.98 s. This re-executes the input-table
-shape checks, three-band parameter calculations, exact adjacent-difference covariance,
-information-ceiling checks, named bias-transfer map, old-log-slope reproduction,
-preregistered template counts, primary pass/fail decision, and apodization quadrature
-convergence.
-
-### 10.2 Supplemental record-consistency audit
-
-The draft README arrived with a separate 105-check script and a recorded result of
-0 failures. After redirecting its hard-coded upload path to this complete directory, it
-again returned **105/105**. That script checks JSON identities and several analytic code
-identities, but it does **not** parse this README; it is therefore treated as a
-supplemental record-consistency check, not as proof that every prose statement or number
-in the README was automatically extracted and audited.
-
-### 10.3 Verification boundary
-
-The successful reproduction establishes consistency of this repository's fixed,
-linearized calculations with their saved records. It does not turn the forecast into an
-end-to-end mission simulation, validate the illustrative equal-white-noise model as an
-instrument noise budget, or make same-data FSD an independent measurement.
+The verification checks the fixed calculations against their published
+records. Assessing the noise and covariance of a real instrument requires
+additional measurements or simulations.

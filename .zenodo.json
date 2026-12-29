@@ -1,0 +1,23 @@
+{
+  "title": "Cosmological recombination radiation: testing annual modulation, the solar dipole and frequency differencing",
+  "creators": [
+    {
+      "name": "Tono, Riku"
+    }
+  ],
+  "description": "<p>Can the Earth's orbital motion make cosmological recombination radiation (CRR) easier to measure? This software compares the annual Doppler signal, the solar dipole and the monopole using linear Fisher calculations on CosmoSpec and CRRfast spectra. With identical noise and foreground treatment, the annual signal-to-noise ratio is 8.05% of the solar dipole value. Differencing adjacent channels increases marginalized parameter errors by 0.68% to 5.77% in the model. An idealized gain slope gives a fourteenfold reduction in the standardized bias of the cold dark matter density parameter. Of 47 preregistered PIXIE-like templates, 43 meet the materiality threshold. None of these 43 achieves a tenfold reduction. The package includes both input tables, five calculations, reference results, reports and 18 tests. The comparisons use model spectra and do not establish a sky detection or a mission sensitivity.</p><p>Extract the ZIP, open the folder containing REPRODUCIBILITY.md and install the packages in requirements.txt. Run <code>python verify_package.py</code> to check the files and reproduce the results. The reference environment uses CPython 3.14.5 on Windows x64, NumPy 2.5.0 and SciPy 1.18.0.</p>",
+  "upload_type": "software",
+  "version": "v1.0.0",
+  "language": "eng",
+  "access_right": "open",
+  "license": "notspecified",
+  "keywords": [
+    "cosmological recombination radiation",
+    "cosmic microwave background",
+    "Doppler modulation",
+    "Fisher information",
+    "frequency-space differencing",
+    "systematic errors",
+    "Python"
+  ]
+}

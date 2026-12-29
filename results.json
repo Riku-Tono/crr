@@ -1,0 +1,127 @@
+{
+  "input": "DI_CRR.dat",
+  "input_rows": 6840,
+  "beta_sun": 0.001233586736861806,
+  "beta_earth": 9.933538755000969e-05,
+  "velocity_ratio_earth_over_sun": 0.0805256611324428,
+  "assumptions": [
+    "same white noise per effective sample in each symmetry channel",
+    "uniform full-sky and full-year coverage",
+    "top-hat frequency bins",
+    "linear nuisance amplitudes with no external priors",
+    "this is a relative-template test, not a mission forecast"
+  ],
+  "bands": {
+    "fts_15ghz_10_4990": {
+      "frequency_min_ghz": 10.0,
+      "frequency_max_ghz": 4990.0,
+      "bin_width_ghz": 15.0,
+      "bins": 332,
+      "raw_d_over_s_norm": 5.124832501093026,
+      "cases": {
+        "white_no_nuisance": {
+          "mono_nuisance_rank": 0,
+          "solar_nuisance_rank": 0,
+          "annual_nuisance_rank": 0,
+          "annual_over_mono": 0.0002939158715208284,
+          "solar_over_mono": 0.00364996533263374,
+          "annual_over_solar": 0.08052566113244279,
+          "mono_snr_needed_for_annual_1sigma": 3402.334126515978,
+          "annual_snr_if_same_band_mono_snr_48": 0.014107961832999763
+        },
+        "equal_smooth_degree_6": {
+          "mono_nuisance_rank": 8,
+          "solar_nuisance_rank": 8,
+          "annual_nuisance_rank": 8,
+          "annual_over_mono": 0.000571634401226835,
+          "solar_over_mono": 0.007098785569567097,
+          "annual_over_solar": 0.08052566113244279,
+          "mono_snr_needed_for_annual_1sigma": 1749.3698732158382,
+          "annual_snr_if_same_band_mono_snr_48": 0.027438451258888084
+        },
+        "annual_favored_12_vs_3": {
+          "mono_nuisance_rank": 14,
+          "solar_nuisance_rank": 14,
+          "annual_nuisance_rank": 5,
+          "annual_over_mono": 0.000803409234887083,
+          "solar_over_mono": 0.008789210515473633,
+          "annual_over_solar": 0.0914085779914658,
+          "mono_snr_needed_for_annual_1sigma": 1244.6956751008063,
+          "annual_snr_if_same_band_mono_snr_48": 0.038563643274579985
+        },
+        "annual_strongly_favored_20_vs_1": {
+          "mono_nuisance_rank": 22,
+          "solar_nuisance_rank": 22,
+          "annual_nuisance_rank": 3,
+          "annual_over_mono": 0.0012784566317846037,
+          "solar_over_mono": 0.01070939808149817,
+          "annual_over_solar": 0.11937707628903048,
+          "mono_snr_needed_for_annual_1sigma": 782.1931343921266,
+          "annual_snr_if_same_band_mono_snr_48": 0.061365918325660976
+        }
+      },
+      "solar_overfit_crossover": {
+        "annual_degree": 3,
+        "first_solar_degree_where_annual_beats_solar": 68,
+        "solar_nuisance_rank": 57,
+        "annual_over_solar_at_crossover": 1.0944421664994461
+      }
+    },
+    "lowfreq_0p1ghz_1_20": {
+      "frequency_min_ghz": 1.0,
+      "frequency_max_ghz": 20.0,
+      "bin_width_ghz": 0.1,
+      "bins": 190,
+      "raw_d_over_s_norm": 2.9209709735313556,
+      "cases": {
+        "white_no_nuisance": {
+          "mono_nuisance_rank": 0,
+          "solar_nuisance_rank": 0,
+          "annual_nuisance_rank": 0,
+          "annual_over_mono": 0.0001675215198134584,
+          "solar_over_mono": 0.00208034951166599,
+          "annual_over_solar": 0.08052566113244282,
+          "mono_snr_needed_for_annual_1sigma": 5969.382328393021,
+          "annual_snr_if_same_band_mono_snr_48": 0.008041032951046004
+        },
+        "equal_smooth_degree_6": {
+          "mono_nuisance_rank": 8,
+          "solar_nuisance_rank": 8,
+          "annual_nuisance_rank": 8,
+          "annual_over_mono": 0.000992547636331825,
+          "solar_over_mono": 0.012325855166831276,
+          "annual_over_solar": 0.08052566113244282,
+          "mono_snr_needed_for_annual_1sigma": 1007.5083183873339,
+          "annual_snr_if_same_band_mono_snr_48": 0.047642286543927596
+        },
+        "annual_favored_12_vs_3": {
+          "mono_nuisance_rank": 14,
+          "solar_nuisance_rank": 14,
+          "annual_nuisance_rank": 5,
+          "annual_over_mono": 0.001457261532364741,
+          "solar_over_mono": 0.012673625444345745,
+          "annual_over_solar": 0.11498379360855174,
+          "mono_snr_needed_for_annual_1sigma": 686.2186215656642,
+          "annual_snr_if_same_band_mono_snr_48": 0.06994855355350757
+        },
+        "annual_strongly_favored_20_vs_1": {
+          "mono_nuisance_rank": 21,
+          "solar_nuisance_rank": 21,
+          "annual_nuisance_rank": 3,
+          "annual_over_mono": 0.0031397577838861604,
+          "solar_over_mono": 0.01765310714202945,
+          "annual_over_solar": 0.17785864882737043,
+          "mono_snr_needed_for_annual_1sigma": 318.4959060001991,
+          "annual_snr_if_same_band_mono_snr_48": 0.1507083736265357
+        }
+      },
+      "solar_overfit_crossover": {
+        "annual_degree": 3,
+        "first_solar_degree_where_annual_beats_solar": 59,
+        "solar_nuisance_rank": 57,
+        "annual_over_solar_at_crossover": 1.001305859463063
+      }
+    }
+  },
+  "runtime_seconds": 0.18012979999912204
+}

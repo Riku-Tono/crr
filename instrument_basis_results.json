@@ -1,0 +1,2441 @@
+{
+  "preregistration": "INSTRUMENT_BASIS_PREREGISTRATION.md",
+  "input": "CRRfast_reference\\CRRfast-main\\CRRfast\\table_Taylor_coeff_1.dat",
+  "instrument_model": "PIXIE-like nulling FTS basis on retained forecast grid",
+  "band_ghz": [
+    20.0,
+    600.0
+  ],
+  "bin_width_ghz": 5.0,
+  "channels": 116,
+  "parameters": [
+    "omega_b",
+    "Y_p",
+    "T_0",
+    "omega_cdm",
+    "N_eff"
+  ],
+  "template_count": 47,
+  "template_counts_by_family": {
+    "blackbody_calibration_curvature": 21,
+    "frequency_metrology": 2,
+    "fts_apodization": 4,
+    "single_pole_time_constant": 20
+  },
+  "mono_nuisance_rank": 10,
+  "fsd_nuisance_rank": 10,
+  "sigma_fsd_over_mono": {
+    "omega_b": 1.014172993683918,
+    "Y_p": 1.057700967943808,
+    "T_0": 1.0108122250649938,
+    "omega_cdm": 1.0145378415459108,
+    "N_eff": 1.0068159907750398
+  },
+  "success_rule": {
+    "sigma_fsd_over_mono_max": 1.1,
+    "R_min_each_material_template": 10.0,
+    "materiality_min_abs_mono_bias_sigma_per_unit": 0.01
+  },
+  "families": {
+    "blackbody_calibration_curvature": {
+      "omega_b": {
+        "templates_total": 21,
+        "templates_material": 21,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 1.0503867710337322,
+        "R_median": 1.050447577605352,
+        "R_max": 1.0505082707190898,
+        "worst_template": "calibrator_curvature_T_2.7300K",
+        "worst_mono_bias_sigma_per_unit": -7.004880979485637,
+        "worst_fsd_bias_sigma_per_unit": -6.668858722003727
+      },
+      "Y_p": {
+        "templates_total": 21,
+        "templates_material": 21,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 1.1324587634807612,
+        "R_median": 1.1325828323147271,
+        "R_max": 1.13270663940125,
+        "worst_template": "calibrator_curvature_T_2.7300K",
+        "worst_mono_bias_sigma_per_unit": 7.460960727499421,
+        "worst_fsd_bias_sigma_per_unit": 6.588284684704258
+      },
+      "T_0": {
+        "templates_total": 21,
+        "templates_material": 21,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.9040365996015086,
+        "R_median": 0.9041969731513662,
+        "R_max": 0.9043579314070683,
+        "worst_template": "calibrator_curvature_T_2.7200K",
+        "worst_mono_bias_sigma_per_unit": -1.795214350294255,
+        "worst_fsd_bias_sigma_per_unit": -1.9857761854836073
+      },
+      "omega_cdm": {
+        "templates_total": 21,
+        "templates_material": 21,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 1.1314394182192378,
+        "R_median": 1.1316224094817453,
+        "R_max": 1.131804951767005,
+        "worst_template": "calibrator_curvature_T_2.7300K",
+        "worst_mono_bias_sigma_per_unit": -2.367526124290468,
+        "worst_fsd_bias_sigma_per_unit": -2.09249040308026
+      },
+      "N_eff": {
+        "templates_total": 21,
+        "templates_material": 21,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.722301297936186,
+        "R_median": 0.7228011106332265,
+        "R_max": 0.7233024572851221,
+        "worst_template": "calibrator_curvature_T_2.7200K",
+        "worst_mono_bias_sigma_per_unit": -0.42696383874195143,
+        "worst_fsd_bias_sigma_per_unit": -0.5911159788330782
+      }
+    },
+    "frequency_metrology": {
+      "omega_b": {
+        "templates_total": 2,
+        "templates_material": 2,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.9844743678965041,
+        "R_median": 1.0632663591051084,
+        "R_max": 1.1420583503137127,
+        "worst_template": "global_frequency_scale",
+        "worst_mono_bias_sigma_per_unit": 7.8360195167679105,
+        "worst_fsd_bias_sigma_per_unit": 7.959597296078811
+      },
+      "Y_p": {
+        "templates_total": 2,
+        "templates_material": 2,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.9967817645724165,
+        "R_median": 1.1572028932185914,
+        "R_max": 1.3176240218647661,
+        "worst_template": "global_frequency_scale",
+        "worst_mono_bias_sigma_per_unit": -7.888180097137205,
+        "worst_fsd_bias_sigma_per_unit": -7.913648079748881
+      },
+      "T_0": {
+        "templates_total": 2,
+        "templates_material": 2,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.615798814157856,
+        "R_median": 0.8559308641235999,
+        "R_max": 1.0960629140893436,
+        "worst_template": "global_frequency_zero_point",
+        "worst_mono_bias_sigma_per_unit": -5.269635307665884,
+        "worst_fsd_bias_sigma_per_unit": -8.55739762161193
+      },
+      "omega_cdm": {
+        "templates_total": 2,
+        "templates_material": 2,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.917835733946462,
+        "R_median": 1.1880281468853822,
+        "R_max": 1.4582205598243025,
+        "worst_template": "global_frequency_scale",
+        "worst_mono_bias_sigma_per_unit": 2.2725579775225824,
+        "worst_fsd_bias_sigma_per_unit": 2.475996404880813
+      },
+      "N_eff": {
+        "templates_total": 2,
+        "templates_material": 2,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.23935899889561768,
+        "R_median": 0.7292364231369187,
+        "R_max": 1.2191138473782197,
+        "worst_template": "global_frequency_zero_point",
+        "worst_mono_bias_sigma_per_unit": -0.8362271070932893,
+        "worst_fsd_bias_sigma_per_unit": -3.4936104802893184
+      }
+    },
+    "fts_apodization": {
+      "omega_b": {
+        "templates_total": 4,
+        "templates_material": 4,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.8526415037997291,
+        "R_median": 1.0300501275905605,
+        "R_max": 1.1823024655704144,
+        "worst_template": "apodization_legendre_P2",
+        "worst_mono_bias_sigma_per_unit": -1.7476471120322032,
+        "worst_fsd_bias_sigma_per_unit": -2.049685716967744
+      },
+      "Y_p": {
+        "templates_total": 4,
+        "templates_material": 4,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.7213987441151253,
+        "R_median": 1.096731778126039,
+        "R_max": 1.392146548818364,
+        "worst_template": "apodization_legendre_P2",
+        "worst_mono_bias_sigma_per_unit": 1.4484170064797357,
+        "worst_fsd_bias_sigma_per_unit": 2.0077897533026317
+      },
+      "T_0": {
+        "templates_total": 4,
+        "templates_material": 4,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.5323557835116849,
+        "R_median": 0.97462737248778,
+        "R_max": 1.460414225844457,
+        "worst_template": "apodization_legendre_P8",
+        "worst_mono_bias_sigma_per_unit": 0.22875666878180057,
+        "worst_fsd_bias_sigma_per_unit": 0.4297063653048103
+      },
+      "omega_cdm": {
+        "templates_total": 4,
+        "templates_material": 4,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.5658540323401716,
+        "R_median": 1.0564502183978657,
+        "R_max": 1.7087441239817205,
+        "worst_template": "apodization_legendre_P2",
+        "worst_mono_bias_sigma_per_unit": -0.4229285366276204,
+        "worst_fsd_bias_sigma_per_unit": -0.7474163166754118
+      },
+      "N_eff": {
+        "templates_total": 4,
+        "templates_material": 4,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.4463535848762496,
+        "R_median": 1.2681584047642405,
+        "R_max": 3.9253897110567104,
+        "worst_template": "apodization_legendre_P8",
+        "worst_mono_bias_sigma_per_unit": 0.12987384842252023,
+        "worst_fsd_bias_sigma_per_unit": 0.29096629403912466
+      }
+    },
+    "single_pole_time_constant": {
+      "omega_b": {
+        "templates_total": 20,
+        "templates_material": 18,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 1.027926762190943,
+        "R_median": 1.0301497068280798,
+        "R_max": 1.0392290767170904,
+        "worst_template": "single_pole_tau_03ms",
+        "worst_mono_bias_sigma_per_unit": 0.012323020765593681,
+        "worst_fsd_bias_sigma_per_unit": 0.011988228363009206
+      },
+      "Y_p": {
+        "templates_total": 20,
+        "templates_material": 18,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 1.0860390026783227,
+        "R_median": 1.090648424909654,
+        "R_max": 1.1094901247957036,
+        "worst_template": "single_pole_tau_03ms",
+        "worst_mono_bias_sigma_per_unit": -0.012887121138100185,
+        "worst_fsd_bias_sigma_per_unit": -0.011866167887450414
+      },
+      "T_0": {
+        "templates_total": 20,
+        "templates_material": 15,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.9359755853772574,
+        "R_median": 0.9606414456664132,
+        "R_max": 0.9691250753668006,
+        "worst_template": "single_pole_tau_20ms",
+        "worst_mono_bias_sigma_per_unit": 0.13513667674703717,
+        "worst_fsd_bias_sigma_per_unit": 0.14438055741867298
+      },
+      "omega_cdm": {
+        "templates_total": 20,
+        "templates_material": 16,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 1.0605545788108477,
+        "R_median": 1.0692372642603756,
+        "R_max": 1.0968893427939865,
+        "worst_template": "single_pole_tau_05ms",
+        "worst_mono_bias_sigma_per_unit": 0.010874559975959965,
+        "worst_fsd_bias_sigma_per_unit": 0.010253654260918019
+      },
+      "N_eff": {
+        "templates_total": 20,
+        "templates_material": 11,
+        "templates_R_ge_10": 0,
+        "pass_fraction": 0.0,
+        "R_min": 0.8173305618370497,
+        "R_median": 0.8697865471644017,
+        "R_max": 0.8955068231696885,
+        "worst_template": "single_pole_tau_20ms",
+        "worst_mono_bias_sigma_per_unit": 0.036967483533085786,
+        "worst_fsd_bias_sigma_per_unit": 0.045229537789455564
+      }
+    }
+  },
+  "overall_preregistered_set": {
+    "omega_b": {
+      "templates_total": 47,
+      "templates_material": 45,
+      "templates_R_ge_10": 0,
+      "pass_fraction": 0.0,
+      "R_min": 0.8526415037997291,
+      "R_median": 1.0503928564058027,
+      "R_max": 1.1823024655704144,
+      "worst_template": "apodization_legendre_P2",
+      "worst_mono_bias_sigma_per_unit": -1.7476471120322032,
+      "worst_fsd_bias_sigma_per_unit": -2.049685716967744
+    },
+    "Y_p": {
+      "templates_total": 47,
+      "templates_material": 45,
+      "templates_R_ge_10": 0,
+      "pass_fraction": 0.0,
+      "R_min": 0.7213987441151253,
+      "R_median": 1.1324711813560087,
+      "R_max": 1.392146548818364,
+      "worst_template": "apodization_legendre_P2",
+      "worst_mono_bias_sigma_per_unit": 1.4484170064797357,
+      "worst_fsd_bias_sigma_per_unit": 2.0077897533026317
+    },
+    "T_0": {
+      "templates_total": 47,
+      "templates_material": 42,
+      "templates_R_ge_10": 0,
+      "pass_fraction": 0.0,
+      "R_min": 0.5323557835116849,
+      "R_median": 0.9043176388682772,
+      "R_max": 1.460414225844457,
+      "worst_template": "apodization_legendre_P8",
+      "worst_mono_bias_sigma_per_unit": 0.22875666878180057,
+      "worst_fsd_bias_sigma_per_unit": 0.4297063653048103
+    },
+    "omega_cdm": {
+      "templates_total": 47,
+      "templates_material": 43,
+      "templates_R_ge_10": 0,
+      "pass_fraction": 0.0,
+      "R_min": 0.5658540323401716,
+      "R_median": 1.1314760516501738,
+      "R_max": 1.7087441239817205,
+      "worst_template": "apodization_legendre_P2",
+      "worst_mono_bias_sigma_per_unit": -0.4229285366276204,
+      "worst_fsd_bias_sigma_per_unit": -0.7474163166754118
+    },
+    "N_eff": {
+      "templates_total": 47,
+      "templates_material": 38,
+      "templates_R_ge_10": 0,
+      "pass_fraction": 0.0,
+      "R_min": 0.23935899889561768,
+      "R_median": 0.7231268188923454,
+      "R_max": 3.9253897110567104,
+      "worst_template": "global_frequency_zero_point",
+      "worst_mono_bias_sigma_per_unit": -0.8362271070932893,
+      "worst_fsd_bias_sigma_per_unit": -3.4936104802893184
+    }
+  },
+  "omega_cdm_full_range_maintains_tenfold": false,
+  "old_logarithmic_slope_reference_not_in_decision": {
+    "omega_b": {
+      "mono_bias_sigma_per_ppm": 0.4004889381719388,
+      "fsd_bias_sigma_per_ppm": -0.17757229067524674,
+      "R": 2.2553571655184275
+    },
+    "Y_p": {
+      "mono_bias_sigma_per_ppm": -0.9617525010307213,
+      "fsd_bias_sigma_per_ppm": 0.21015499894410344,
+      "R": 4.576396021331504
+    },
+    "T_0": {
+      "mono_bias_sigma_per_ppm": -0.5888032085051561,
+      "fsd_bias_sigma_per_ppm": -0.0812552760063553,
+      "R": 7.246338175740163
+    },
+    "omega_cdm": {
+      "mono_bias_sigma_per_ppm": 0.54833331676203,
+      "fsd_bias_sigma_per_ppm": -0.03915395492089813,
+      "R": 14.00454482490506
+    },
+    "N_eff": {
+      "mono_bias_sigma_per_ppm": -0.4638899557108912,
+      "fsd_bias_sigma_per_ppm": -0.061587176437582575,
+      "R": 7.532249123014022
+    }
+  },
+  "arbitrary_signed_mixture_diagnostic": {
+    "omega_b": {
+      "cosine_mono_vs_fsd_bias_vectors": 0.9989201352555603,
+      "nonproportional": true,
+      "uniform_R_ge_10_for_arbitrary_signed_mixtures": false,
+      "constructed_mono_null_fsd_bias_norm": 4.172795063368395,
+      "warning": "coefficients mix heterogeneous stated units; algebraic diagnostic only"
+    },
+    "Y_p": {
+      "cosine_mono_vs_fsd_bias_vectors": 0.9964490550178107,
+      "nonproportional": true,
+      "uniform_R_ge_10_for_arbitrary_signed_mixtures": false,
+      "constructed_mono_null_fsd_bias_norm": 13.56741809738684,
+      "warning": "coefficients mix heterogeneous stated units; algebraic diagnostic only"
+    },
+    "T_0": {
+      "cosine_mono_vs_fsd_bias_vectors": 0.9801269888473381,
+      "nonproportional": true,
+      "uniform_R_ge_10_for_arbitrary_signed_mixtures": false,
+      "constructed_mono_null_fsd_bias_norm": 6.437181465505908,
+      "warning": "coefficients mix heterogeneous stated units; algebraic diagnostic only"
+    },
+    "omega_cdm": {
+      "cosine_mono_vs_fsd_bias_vectors": 0.9901310090464275,
+      "nonproportional": true,
+      "uniform_R_ge_10_for_arbitrary_signed_mixtures": false,
+      "constructed_mono_null_fsd_bias_norm": 3.5204767456817416,
+      "warning": "coefficients mix heterogeneous stated units; algebraic diagnostic only"
+    },
+    "N_eff": {
+      "cosine_mono_vs_fsd_bias_vectors": 0.8507834569642188,
+      "nonproportional": true,
+      "uniform_R_ge_10_for_arbitrary_signed_mixtures": false,
+      "constructed_mono_null_fsd_bias_norm": 5.614271092461018,
+      "warning": "coefficients mix heterogeneous stated units; algebraic diagnostic only"
+    }
+  },
+  "template_results": {
+    "calibrator_curvature_T_2.7200K": {
+      "name": "calibrator_curvature_T_2.7200K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.72
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.024401163904668,
+        "Y_p": 7.482817411836037,
+        "T_0": -1.795214350294255,
+        "omega_cdm": -2.375156177667863,
+        "N_eff": -0.42696383874195143
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.686669072197168,
+        "Y_p": 6.606138916773246,
+        "T_0": -1.9857761854836073,
+        "omega_cdm": -2.0985560930438623,
+        "N_eff": -0.5911159788330782
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0505082707190898,
+        "Y_p": 1.13270663940125,
+        "T_0": 0.9040365996015086,
+        "omega_cdm": 1.131804951767005,
+        "N_eff": 0.722301297936186
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014236088979919934,
+        "Y_p": 0.013363950300567777,
+        "T_0": 0.05570365454331898,
+        "omega_cdm": 0.04210249453919648,
+        "N_eff": 0.234211872121653
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014955129216098782,
+        "Y_p": 0.01513743523408145,
+        "T_0": 0.050358142438719215,
+        "omega_cdm": 0.047651811801205875,
+        "N_eff": 0.169171539225534
+      }
+    },
+    "calibrator_curvature_T_2.7205K": {
+      "name": "calibrator_curvature_T_2.7205K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7205000000000004
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.023429530063775,
+        "Y_p": 7.481728966554628,
+        "T_0": -1.7949777728236127,
+        "omega_cdm": -2.3747760123738084,
+        "N_eff": -0.42694037339280483
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.685782747444622,
+        "Y_p": 6.6052501171286035,
+        "T_0": -1.985479331299945,
+        "omega_cdm": -2.098254003758824,
+        "N_eff": -0.5910426567560672
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0505022067533087,
+        "Y_p": 1.1326942710546504,
+        "T_0": 0.904052610635032,
+        "omega_cdm": 1.131786717966281,
+        "N_eff": 0.7223512017492335
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014238058426008294,
+        "Y_p": 0.013365894494043733,
+        "T_0": 0.055710996266373665,
+        "omega_cdm": 0.04210923450420099,
+        "N_eff": 0.23422474479356722
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014957111796404254,
+        "Y_p": 0.015139472120924232,
+        "T_0": 0.05036567161569363,
+        "omega_cdm": 0.047658672315582115,
+        "N_eff": 0.1691925258810408
+      }
+    },
+    "calibrator_curvature_T_2.7210K": {
+      "name": "calibrator_curvature_T_2.7210K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.721
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.0224574255349355,
+        "Y_p": 7.4806400615763256,
+        "T_0": -1.7947410934433499,
+        "omega_cdm": -2.374395690003504,
+        "N_eff": -0.42691690960974576
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.684895972919789,
+        "Y_p": 6.604360910902268,
+        "T_0": -1.985182363742708,
+        "omega_cdm": -2.0979517741654536,
+        "N_eff": -0.5909693262374685
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504961414482128,
+        "Y_p": 1.1326818995048444,
+        "T_0": 0.9040686267531034,
+        "omega_cdm": 1.1317684797344865,
+        "N_eff": 0.7224011309145313
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014240029371539053,
+        "Y_p": 0.013367840074760653,
+        "T_0": 0.05571834308877514,
+        "omega_cdm": 0.04211597941363027,
+        "N_eff": 0.23423761802129653
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014959095908910995,
+        "Y_p": 0.015141510488156878,
+        "T_0": 0.05037320592122721,
+        "omega_cdm": 0.047665537993493254,
+        "N_eff": 0.16921352016131058
+      }
+    },
+    "calibrator_curvature_T_2.7215K": {
+      "name": "calibrator_curvature_T_2.7215K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7215000000000003
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.0214848602241915,
+        "Y_p": 7.479550681388677,
+        "T_0": -1.7945043545512744,
+        "omega_cdm": -2.374015234746461,
+        "N_eff": -0.42689342008662007
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.684008756367866,
+        "Y_p": 6.603471279473507,
+        "T_0": -1.9848853265265332,
+        "omega_cdm": -2.097649426059282,
+        "N_eff": -0.5908959615657234
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504900750668245,
+        "Y_p": 1.1326695255930634,
+        "T_0": 0.9040846494097382,
+        "omega_cdm": 1.1317502368383687,
+        "N_eff": 0.7224510706681113
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014242001797438479,
+        "Y_p": 0.013369787071411848,
+        "T_0": 0.05572569369719114,
+        "omega_cdm": 0.042122728841999094,
+        "N_eff": 0.23425050678857784
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014961081537292998,
+        "Y_p": 0.01514355037945633,
+        "T_0": 0.050380744249339506,
+        "omega_cdm": 0.04767240834321086,
+        "N_eff": 0.16923452943395575
+      }
+    },
+    "calibrator_curvature_T_2.7220K": {
+      "name": "calibrator_curvature_T_2.7220K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.722
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.020511824113542,
+        "Y_p": 7.478460843853343,
+        "T_0": -1.7942675326223831,
+        "omega_cdm": -2.373634630354097,
+        "N_eff": -0.4268699228352394
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.683121089415044,
+        "Y_p": 6.60258124267053,
+        "T_0": -1.9845881950614779,
+        "omega_cdm": -2.0973469449472324,
+        "N_eff": -0.5908225795822194
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504840074247448,
+        "Y_p": 1.132657148619734,
+        "T_0": 0.9041006779579281,
+        "omega_cdm": 1.1317319893461002,
+        "N_eff": 0.7225010309136903
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014243975725035787,
+        "Y_p": 0.013371735453050005,
+        "T_0": 0.055733048824578905,
+        "omega_cdm": 0.042129483081009014,
+        "N_eff": 0.23426340121554404
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014963068701296378,
+        "Y_p": 0.015145591750349028,
+        "T_0": 0.050388287226964104,
+        "omega_cdm": 0.047679283697393195,
+        "N_eff": 0.16925554888357802
+      }
+    },
+    "calibrator_curvature_T_2.7225K": {
+      "name": "calibrator_curvature_T_2.7225K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7225
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.019538330151868,
+        "Y_p": 7.47737052946896,
+        "T_0": -1.7940306378835906,
+        "omega_cdm": -2.37325388509727,
+        "N_eff": -0.42684640957480374
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.682232983084036,
+        "Y_p": 6.601690778643932,
+        "T_0": -1.9842909809928095,
+        "omega_cdm": -2.0970443372150025,
+        "N_eff": -0.5907491732787444
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504779387252308,
+        "Y_p": 1.1326447693760209,
+        "T_0": 0.9041167122505264,
+        "omega_cdm": 1.1317137377500994,
+        "N_eff": 0.7225510062176536
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014245951129073255,
+        "Y_p": 0.013373685255517485,
+        "T_0": 0.055740408155999795,
+        "omega_cdm": 0.04213624198740178,
+        "N_eff": 0.23427630584877923
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014965057377249248,
+        "Y_p": 0.015147634651943093,
+        "T_0": 0.050395834561504954,
+        "omega_cdm": 0.04768616391430515,
+        "N_eff": 0.16927658052399017
+      }
+    },
+    "calibrator_curvature_T_2.7230K": {
+      "name": "calibrator_curvature_T_2.7230K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7230000000000003
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.018564368966817,
+        "Y_p": 7.4762797591456165,
+        "T_0": -1.7937936636407583,
+        "omega_cdm": -2.3728729976635297,
+        "N_eff": -0.42682288191754336
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.681344429273857,
+        "Y_p": 6.600799909391599,
+        "T_0": -1.983993676699842,
+        "omega_cdm": -2.096741602723218,
+        "N_eff": -0.5906757434616855
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504718688375732,
+        "Y_p": 1.1326323872517916,
+        "T_0": 0.9041327523908943,
+        "omega_cdm": 1.1316954814945608,
+        "N_eff": 0.7226009983347648
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014247928029578038,
+        "Y_p": 0.01337563644239925,
+        "T_0": 0.05574777190205692,
+        "omega_cdm": 0.042143005587937446,
+        "N_eff": 0.23428921980644588
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014967047584294083,
+        "Y_p": 0.015149679034766725,
+        "T_0": 0.050403386449466486,
+        "omega_cdm": 0.047693049000468835,
+        "N_eff": 0.16929762413121094
+      }
+    },
+    "calibrator_curvature_T_2.7235K": {
+      "name": "calibrator_curvature_T_2.7235K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7235
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.017589950403385,
+        "Y_p": 7.475188525933334,
+        "T_0": -1.7935566160204703,
+        "omega_cdm": -2.3724919766671846,
+        "N_eff": -0.4267993316198437
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.680455437229615,
+        "Y_p": 6.599908627440158,
+        "T_0": -1.9836962886482365,
+        "omega_cdm": -2.0964387494949355,
+        "N_eff": -0.5906022822655145
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504657977800358,
+        "Y_p": 1.1326200024730742,
+        "T_0": 0.9041487985253356,
+        "omega_cdm": 1.1316772203522543,
+        "N_eff": 0.7226510029434146
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014249906407576835,
+        "Y_p": 0.013377589027096041,
+        "T_0": 0.05575513987502621,
+        "omega_cdm": 0.04214977373305069,
+        "N_eff": 0.23430214761693077
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014969039302726044,
+        "Y_p": 0.015151724916953288,
+        "T_0": 0.05041094272961698,
+        "omega_cdm": 0.04769993877669527,
+        "N_eff": 0.169318681967171
+      }
+    },
+    "calibrator_curvature_T_2.7240K": {
+      "name": "calibrator_curvature_T_2.7240K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.724
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.016615082233317,
+        "Y_p": 7.474096821129074,
+        "T_0": -1.7933195060155087,
+        "omega_cdm": -2.372110821274725,
+        "N_eff": -0.42677576117345356
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.679566014327944,
+        "Y_p": 6.599016924000735,
+        "T_0": -1.9833988279637655,
+        "omega_cdm": -2.0961357764183477,
+        "N_eff": -0.5905287923649302
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504597255543833,
+        "Y_p": 1.132607615226089,
+        "T_0": 0.9041648511291097,
+        "omega_cdm": 1.1316589545205578,
+        "N_eff": 0.7227010210024072
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014251886248286407,
+        "Y_p": 0.01337954302616239,
+        "T_0": 0.055762511735672385,
+        "omega_cdm": 0.04215654644088762,
+        "N_eff": 0.23431508791652583
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014971032517007227,
+        "Y_p": 0.015153772319676637,
+        "T_0": 0.050418503122069455,
+        "omega_cdm": 0.04770683327149222,
+        "N_eff": 0.16933975327354203
+      }
+    },
+    "calibrator_curvature_T_2.7245K": {
+      "name": "calibrator_curvature_T_2.7245K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7245
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.015639752587337,
+        "Y_p": 7.47300465522683,
+        "T_0": -1.7930823228333599,
+        "omega_cdm": -2.371729523469577,
+        "N_eff": -0.4267521776773032
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.678676149422819,
+        "Y_p": 6.598124810084373,
+        "T_0": -1.9831012834817665,
+        "omega_cdm": -2.0958326761561583,
+        "N_eff": -0.5904552804221057
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504536521348828,
+        "Y_p": 1.1325952252078222,
+        "T_0": 0.9041809098550998,
+        "omega_cdm": 1.1316406841310562,
+        "N_eff": 0.722751056391986
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014253867576812285,
+        "Y_p": 0.013381498421797073,
+        "T_0": 0.055769887821984575,
+        "omega_cdm": 0.04216332385731367,
+        "N_eff": 0.23432803681113704
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014973027253109457,
+        "Y_p": 0.015155821218653373,
+        "T_0": 0.05042606791339886,
+        "omega_cdm": 0.04771373265512972,
+        "N_eff": 0.16936083614750946
+      }
+    },
+    "calibrator_curvature_T_2.7250K": {
+      "name": "calibrator_curvature_T_2.7250K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.725
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.014663951542508,
+        "Y_p": 7.4719120439928055,
+        "T_0": -1.792845038753323,
+        "omega_cdm": -2.371348079786179,
+        "N_eff": -0.4267285846569147
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.677785832524319,
+        "Y_p": 6.59723230019478,
+        "T_0": -1.982803627958168,
+        "omega_cdm": -2.095529445084246,
+        "N_eff": -0.590381750082079
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.050447577605352,
+        "Y_p": 1.1325828323147271,
+        "T_0": 0.9041969731513662,
+        "omega_cdm": 1.1316224094817453,
+        "N_eff": 0.7228011106332265
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014255850414332426,
+        "Y_p": 0.01338345518673457,
+        "T_0": 0.05577726899896281,
+        "omega_cdm": 0.042170106047449966,
+        "N_eff": 0.23434099236731223
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014975023534439748,
+        "Y_p": 0.015157871581549062,
+        "T_0": 0.0504336377995117,
+        "omega_cdm": 0.047720637013516046,
+        "N_eff": 0.16938192954998574
+      }
+    },
+    "calibrator_curvature_T_2.7255K": {
+      "name": "calibrator_curvature_T_2.7255K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7255000000000003
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.013687695922022,
+        "Y_p": 7.470818974664054,
+        "T_0": -1.7926076925917926,
+        "omega_cdm": -2.3709665061040255,
+        "N_eff": -0.4267049661730418
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.676895079852566,
+        "Y_p": 6.596339381546675,
+        "T_0": -1.9825059001160512,
+        "omega_cdm": -2.0952260984819286,
+        "N_eff": -0.5903081857702066
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.050441501931897,
+        "Y_p": 1.1325704368037437,
+        "T_0": 0.9042130429406832,
+        "omega_cdm": 1.131604129894087,
+        "N_eff": 0.7228511758079333
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.0142578347276773,
+        "Y_p": 0.013385413344792868,
+        "T_0": 0.05578465406193686,
+        "omega_cdm": 0.04217689273237356,
+        "N_eff": 0.23435396334114136
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014977021325638102,
+        "Y_p": 0.01515992343871072,
+        "T_0": 0.050441211798737264,
+        "omega_cdm": 0.047727546002053825,
+        "N_eff": 0.16940303795639336
+      }
+    },
+    "calibrator_curvature_T_2.7260K": {
+      "name": "calibrator_curvature_T_2.7260K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.726
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.012710986434461,
+        "Y_p": 7.469725427687147,
+        "T_0": -1.7923702811837037,
+        "omega_cdm": -2.37058478573412,
+        "N_eff": -0.42668133847362033
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.676003891181098,
+        "Y_p": 6.595446033843708,
+        "T_0": -1.9822080976339604,
+        "omega_cdm": -2.0949226189626478,
+        "N_eff": -0.590234604269434
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504354252546417,
+        "Y_p": 1.1325580391920704,
+        "T_0": 0.9042291186899829,
+        "omega_cdm": 1.1315858467879703,
+        "N_eff": 0.7229012589015302
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.0142598205164083,
+        "Y_p": 0.013387372931987813,
+        "T_0": 0.05579204311173847,
+        "omega_cdm": 0.042183684212345994,
+        "N_eff": 0.2343669408128627
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014979020628208219,
+        "Y_p": 0.015161976837785114,
+        "T_0": 0.050448789972840816,
+        "omega_cdm": 0.04773446002006387,
+        "N_eff": 0.16942415655851886
+      }
+    },
+    "calibrator_curvature_T_2.7265K": {
+      "name": "calibrator_curvature_T_2.7265K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7265
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.011733825222518,
+        "Y_p": 7.468631429231453,
+        "T_0": -1.792132795653209,
+        "omega_cdm": -2.370202938330042,
+        "N_eff": -0.4266576843264763
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.675112270864022,
+        "Y_p": 6.594552286210427,
+        "T_0": -1.9819102097693735,
+        "omega_cdm": -2.094619028167897,
+        "N_eff": -0.5901609869013104
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504293472078072,
+        "Y_p": 1.132545638442927,
+        "T_0": 0.9042452008266065,
+        "omega_cdm": 1.1315675578499782,
+        "N_eff": 0.722951353607222
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014261807777169363,
+        "Y_p": 0.013389333902408186,
+        "T_0": 0.055799436427115504,
+        "omega_cdm": 0.042190480141104006,
+        "N_eff": 0.23437993425071071
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014981021433375243,
+        "Y_p": 0.015164031712828409,
+        "T_0": 0.05045637259804852,
+        "omega_cdm": 0.04774137857778706,
+        "N_eff": 0.169445290724923
+      }
+    },
+    "calibrator_curvature_T_2.7270K": {
+      "name": "calibrator_curvature_T_2.7270K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.727
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.010756207489265,
+        "Y_p": 7.467536971946257,
+        "T_0": -1.7918952267115804,
+        "omega_cdm": -2.3698209421185936,
+        "N_eff": -0.4266340259044887
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.674220211674058,
+        "Y_p": 6.5936581268138585,
+        "T_0": -1.9816122295188423,
+        "omega_cdm": -2.0943153021077414,
+        "N_eff": -0.590087357429999
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504232682084063,
+        "Y_p": 1.1325332354704092,
+        "T_0": 0.904261287863909,
+        "omega_cdm": 1.1315492656399828,
+        "N_eff": 0.7230014683971594
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014263796520719785,
+        "Y_p": 0.013391296270199396,
+        "T_0": 0.05580683429996981,
+        "omega_cdm": 0.042197280909586826,
+        "N_eff": 0.23439293147796697
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.01498302375835417,
+        "Y_p": 0.015166088092031746,
+        "T_0": 0.05046395985569847,
+        "omega_cdm": 0.04774830222524704,
+        "N_eff": 0.1694664336404849
+      }
+    },
+    "calibrator_curvature_T_2.7275K": {
+      "name": "calibrator_curvature_T_2.7275K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7275
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.00977813083759,
+        "Y_p": 7.466442072626119,
+        "T_0": -1.7916575772790262,
+        "omega_cdm": -2.3694388111722353,
+        "N_eff": -0.42661034827077476
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.673327712838245,
+        "Y_p": 6.592763574642366,
+        "T_0": -1.9813141583790872,
+        "omega_cdm": -2.094011456263527,
+        "N_eff": -0.5900136999107017
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.050417188017318,
+        "Y_p": 1.1325208295568443,
+        "T_0": 0.9042773805971189,
+        "omega_cdm": 1.1315309685077704,
+        "N_eff": 0.7230515975058579
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014265786752946933,
+        "Y_p": 0.013393260006211728,
+        "T_0": 0.05581423664217639,
+        "omega_cdm": 0.042204086270759986,
+        "N_eff": 0.23440594070289358
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014985027605885224,
+        "Y_p": 0.015168145932705412,
+        "T_0": 0.050471551710815,
+        "omega_cdm": 0.04775523061293854,
+        "N_eff": 0.1694875898900906
+      }
+    },
+    "calibrator_curvature_T_2.7280K": {
+      "name": "calibrator_curvature_T_2.7280K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.728
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.008799605225241,
+        "Y_p": 7.465346708158667,
+        "T_0": -1.7914198649399462,
+        "omega_cdm": -2.3690565464217634,
+        "N_eff": -0.42658665262433726
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.672434782698195,
+        "Y_p": 6.591868604956911,
+        "T_0": -1.9810160150390368,
+        "omega_cdm": -2.0937074900572292,
+        "N_eff": -0.5899400165641857
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504111068120514,
+        "Y_p": 1.1325084214428855,
+        "T_0": 0.9042934793763621,
+        "omega_cdm": 1.1315126672050104,
+        "N_eff": 0.7231017402562053
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014267778454594053,
+        "Y_p": 0.013395225152867023,
+        "T_0": 0.05582164290857203,
+        "omega_cdm": 0.04221089621142247,
+        "N_eff": 0.23441896127036696
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.01498703295823928,
+        "Y_p": 0.015170205292745466,
+        "T_0": 0.050479147690297425,
+        "omega_cdm": 0.04776216375730051,
+        "N_eff": 0.16950875884365435
+      }
+    },
+    "calibrator_curvature_T_2.7285K": {
+      "name": "calibrator_curvature_T_2.7285K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7285
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.007820625979398,
+        "Y_p": 7.464250891857244,
+        "T_0": -1.791182074734791,
+        "omega_cdm": -2.368674144702791,
+        "N_eff": -0.42656293847349835
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.671541417936982,
+        "Y_p": 6.59097323286805,
+        "T_0": -1.9807177835694973,
+        "omega_cdm": -2.0934034016766754,
+        "N_eff": -0.5898663060020466
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0504050244128442,
+        "Y_p": 1.132496010548838,
+        "T_0": 0.9043095839261162,
+        "omega_cdm": 1.1314943611946184,
+        "N_eff": 0.7231518975284856
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.01426977163617458,
+        "Y_p": 0.013397191687258272,
+        "T_0": 0.055829053567771084,
+        "omega_cdm": 0.04221771079134546,
+        "N_eff": 0.23443199345414495
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014989039823861674,
+        "Y_p": 0.015172266138378047,
+        "T_0": 0.05048674820285992,
+        "omega_cdm": 0.047769101702952586,
+        "N_eff": 0.16952994090775045
+      }
+    },
+    "calibrator_curvature_T_2.7290K": {
+      "name": "calibrator_curvature_T_2.7290K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.729
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.006841190599411,
+        "Y_p": 7.4631546231996815,
+        "T_0": -1.79094421177667,
+        "omega_cdm": -2.368291602325979,
+        "N_eff": -0.4265392138707954
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.6706476143065725,
+        "Y_p": 6.590077454396113,
+        "T_0": -1.980419470589632,
+        "omega_cdm": -2.0930991856805115,
+        "N_eff": -0.5897925774653002
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0503989411120747,
+        "Y_p": 1.1324835974759533,
+        "T_0": 0.9043256938104384,
+        "omega_cdm": 1.1314760516501738,
+        "N_eff": 0.7232020716569468
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014271766303789362,
+        "Y_p": 0.01339915961129142,
+        "T_0": 0.05583646846307793,
+        "omega_cdm": 0.04222453007973623,
+        "N_eff": 0.2344450328318263
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014991048213299333,
+        "Y_p": 0.015174328479749801,
+        "T_0": 0.050494353082797615,
+        "omega_cdm": 0.04777604457740394,
+        "N_eff": 0.16955113343365769
+      }
+    },
+    "calibrator_curvature_T_2.7295K": {
+      "name": "calibrator_curvature_T_2.7295K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.7295
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.005861317113992,
+        "Y_p": 7.4620579020704,
+        "T_0": -1.7907062806189844,
+        "omega_cdm": -2.3679089370046857,
+        "N_eff": -0.4265154589940451
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.669753392160722,
+        "Y_p": 6.58918127447218,
+        "T_0": -1.9801210783473608,
+        "omega_cdm": -2.092794862137862,
+        "N_eff": -0.5897188094688411
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0503928564058027,
+        "Y_p": 1.1324711813560087,
+        "T_0": 0.904341810306638,
+        "omega_cdm": 1.1314577361804994,
+        "N_eff": 0.7232522553896609
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014273762421719504,
+        "Y_p": 0.013401128926144396,
+        "T_0": 0.05584388745508477,
+        "omega_cdm": 0.0422313537641765,
+        "N_eff": 0.23445809030194187
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014993058081807757,
+        "Y_p": 0.015176392306494924,
+        "T_0": 0.05050196227569151,
+        "omega_cdm": 0.047782991925852954,
+        "N_eff": 0.16957234260523224
+      }
+    },
+    "calibrator_curvature_T_2.7300K": {
+      "name": "calibrator_curvature_T_2.7300K",
+      "family": "blackbody_calibration_curvature",
+      "unit": "ppm fractional calibrator-temperature error",
+      "state": {
+        "temperature_K": 2.73
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -7.004880979485637,
+        "Y_p": 7.460960727499421,
+        "T_0": -1.790468272168035,
+        "omega_cdm": -2.367526124290468,
+        "N_eff": -0.4264916985818869
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -6.668858722003727,
+        "Y_p": 6.588284684704258,
+        "T_0": -1.9798226011931905,
+        "omega_cdm": -2.09249040308026,
+        "N_eff": -0.5896450292491763
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0503867710337322,
+        "Y_p": 1.1324587634807612,
+        "T_0": 0.9043579314070683,
+        "omega_cdm": 1.1314394182192378,
+        "N_eff": 0.7233024572851221
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014275760044011902,
+        "Y_p": 0.013403099634531318,
+        "T_0": 0.05585131082993859,
+        "omega_cdm": 0.04223818228403682,
+        "N_eff": 0.23447115226980178
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.014995069496682032,
+        "Y_p": 0.015178457638930777,
+        "T_0": 0.05050957592853646,
+        "omega_cdm": 0.04778994439008874,
+        "N_eff": 0.16959356059922165
+      }
+    },
+    "single_pole_tau_01ms": {
+      "name": "single_pole_tau_01ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 1
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.001367240565560868,
+        "Y_p": -0.0014297725331576744,
+        "T_0": 0.0003817005656085508,
+        "omega_cdm": 0.00043305650678195843,
+        "N_eff": 0.00011497297681066425
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.0013302137303922155,
+        "Y_p": -0.0013167322233259009,
+        "T_0": 0.00039330820662233554,
+        "omega_cdm": 0.0004087069663889445,
+        "N_eff": 0.000126689531309867
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.027835252578347,
+        "Y_p": 1.0858491254556282,
+        "T_0": 0.970487162946664,
+        "omega_cdm": 1.0595770133505427,
+        "N_eff": 0.907517579565864
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 73.14001831051445,
+        "Y_p": 69.94119531667634,
+        "T_0": 261.9854645501207,
+        "omega_cdm": 230.91674743118327,
+        "N_eff": 869.7695995527582
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 75.17588919377253,
+        "Y_p": 75.94558576793429,
+        "T_0": 254.25353022451048,
+        "omega_cdm": 244.67407757575478,
+        "N_eff": 789.33120176609
+      }
+    },
+    "single_pole_tau_02ms": {
+      "name": "single_pole_tau_02ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 2
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.005472002997931312,
+        "Y_p": -0.005722349591275638,
+        "T_0": 0.001527306946317604,
+        "omega_cdm": 0.0017332629757439515,
+        "N_eff": 0.0004599582063195777
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.005323639319025015,
+        "Y_p": -0.005269592370773058,
+        "T_0": 0.001573919353908102,
+        "omega_cdm": 0.0016356334343516578,
+        "N_eff": 0.0005069730826245802
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0278688449790525,
+        "Y_p": 1.0859188317892907,
+        "T_0": 0.9703845006577003,
+        "omega_cdm": 1.0596891328716282,
+        "N_eff": 0.9072635650366123
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 18.274843788975435,
+        "Y_p": 17.47533917754015,
+        "T_0": 65.47472349360021,
+        "omega_cdm": 57.694649571036955,
+        "N_eff": 217.41105740924706
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 18.784142577546792,
+        "Y_p": 18.97679990479602,
+        "T_0": 63.535656863038234,
+        "omega_cdm": 61.13839317526461,
+        "N_eff": 197.24913102349308
+      }
+    },
+    "single_pole_tau_03ms": {
+      "name": "single_pole_tau_03ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 3
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.012323020765593681,
+        "Y_p": -0.012887121138100185,
+        "T_0": 0.003438191579107277,
+        "omega_cdm": 0.0039036262362916892,
+        "N_eff": 0.0010350964090984007
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.011988228363009206,
+        "Y_p": -0.011866167887450414,
+        "T_0": 0.003543768938314413,
+        "omega_cdm": 0.0036830750661447508,
+        "N_eff": 0.0011414504958473584
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.027926762190943,
+        "Y_p": 1.0860390026783227,
+        "T_0": 0.9702076063521925,
+        "omega_cdm": 1.0598823445588361,
+        "N_eff": 0.9068254934087128
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 8.114893409836947,
+        "Y_p": 7.759684954334337,
+        "T_0": 29.08505756563016,
+        "omega_cdm": 25.61720665526538,
+        "N_eff": 96.60935843367763
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 8.341516108298313,
+        "Y_p": 8.427320508903248,
+        "T_0": 28.218544081365764,
+        "omega_cdm": 27.15122505083089,
+        "N_eff": 87.6078291295189
+      }
+    },
+    "single_pole_tau_04ms": {
+      "name": "single_pole_tau_04ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 4
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.02193353038513848,
+        "Y_p": -0.022938418676522968,
+        "T_0": 0.006116163034430855,
+        "omega_cdm": 0.0069488048609387875,
+        "N_eff": 0.001840425187241525
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.021335871384411523,
+        "Y_p": -0.021117738108886345,
+        "T_0": 0.0063056627694859846,
+        "omega_cdm": 0.006554448131662078,
+        "N_eff": 0.0020309686596506815
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0280119330473476,
+        "Y_p": 1.0862156997235646,
+        "T_0": 0.969947689563713,
+        "omega_cdm": 1.0601662750784038,
+        "N_eff": 0.9061809883162208
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 4.559229556029753,
+        "Y_p": 4.359498420976512,
+        "T_0": 16.35012007316538,
+        "omega_cdm": 14.390963914115433,
+        "N_eff": 54.33527029147134
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 4.686942389100747,
+        "Y_p": 4.735355627784777,
+        "T_0": 15.858761189056048,
+        "omega_cdm": 15.256814607615484,
+        "N_eff": 49.23758893315449
+      }
+    },
+    "single_pole_tau_05ms": {
+      "name": "single_pole_tau_05ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 5
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.03431921555996781,
+        "Y_p": -0.03589345961768605,
+        "T_0": 0.009562726277502038,
+        "omega_cdm": 0.010874559975959965,
+        "N_eff": 0.0028755740190016155
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.03338027793283085,
+        "Y_p": -0.033037149368383485,
+        "T_0": 0.00986262637065849,
+        "omega_cdm": 0.010253654260918019,
+        "N_eff": 0.003176383252353834
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0281285143588776,
+        "Y_p": 1.0864575274777204,
+        "T_0": 0.9695922686426953,
+        "omega_cdm": 1.0605545788108477,
+        "N_eff": 0.905298193116556
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 2.9138195138890817,
+        "Y_p": 2.7860228873208497,
+        "T_0": 10.457268889444974,
+        "omega_cdm": 9.195774378095917,
+        "N_eff": 34.775665428608754
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 2.9957809279246885,
+        "Y_p": 3.0268955376549496,
+        "T_0": 10.139287066323632,
+        "omega_cdm": 9.752620622401102,
+        "N_eff": 31.482347076945384
+      }
+    },
+    "single_pole_tau_06ms": {
+      "name": "single_pole_tau_06ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 6
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.04949519419013976,
+        "Y_p": -0.05176933224844784,
+        "T_0": 0.013778012104002712,
+        "omega_cdm": 0.015686951345385277,
+        "N_eff": 0.004139321463057965
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.04813387573768447,
+        "Y_p": -0.04763571030280924,
+        "T_0": 0.014216959662082753,
+        "omega_cdm": 0.014784156457150994,
+        "N_eff": 0.004578209563769788
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0282819206139575,
+        "Y_p": 1.0867756966225992,
+        "T_0": 0.9691250753668006,
+        "omega_cdm": 1.0610650253094154,
+        "N_eff": 0.9041354279225186
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 2.020398174736763,
+        "Y_p": 1.9316455448968675,
+        "T_0": 7.257941076343558,
+        "omega_cdm": 6.3747249416578065,
+        "N_eff": 24.158548905289422
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 2.077538915523253,
+        "Y_p": 2.0992654326832336,
+        "T_0": 7.033852692619248,
+        "omega_cdm": 6.763997681560702,
+        "N_eff": 21.842599952470945
+      }
+    },
+    "single_pole_tau_07ms": {
+      "name": "single_pole_tau_07ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 7
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.0674719592158658,
+        "Y_p": -0.07057892915939454,
+        "T_0": 0.018759359726666668,
+        "omega_cdm": 0.021391255251954622,
+        "N_eff": 0.005629006945741117
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.06560364446360568,
+        "Y_p": -0.0649190267896292,
+        "T_0": 0.01936897814504831,
+        "omega_cdm": 0.02014774661905108,
+        "N_eff": 0.006236152487505552
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0284788256435444,
+        "Y_p": 1.0871840298547037,
+        "T_0": 0.9685260412905422,
+        "omega_cdm": 1.0617194893511177,
+        "N_eff": 0.9026410045327017
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 1.482097172842809,
+        "Y_p": 1.4168534602467728,
+        "T_0": 5.330672339410857,
+        "omega_cdm": 4.674807477268662,
+        "N_eff": 17.76512286517244
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 1.5243055598149895,
+        "Y_p": 1.5403804546246675,
+        "T_0": 5.16289497830659,
+        "omega_cdm": 4.963334207580472,
+        "N_eff": 16.03552834866612
+      }
+    },
+    "single_pole_tau_08ms": {
+      "name": "single_pole_tau_08ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 8
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.08825022435142021,
+        "Y_p": -0.09232577535653527,
+        "T_0": 0.024499558058253688,
+        "omega_cdm": 0.027990590276274388,
+        "N_eff": 0.007339798940406099
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.08578584463700303,
+        "Y_p": -0.08488174293366695,
+        "T_0": 0.025315438343461127,
+        "omega_cdm": 0.026342999810335846,
+        "N_eff": 0.008148511325626578
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0287271137195773,
+        "Y_p": 1.087698863920427,
+        "T_0": 0.9677714336154019,
+        "omega_cdm": 1.0625437679004233,
+        "N_eff": 0.900753358140753
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 1.1331415952189667,
+        "Y_p": 1.0831211502294902,
+        "T_0": 4.0817062806694535,
+        "omega_cdm": 3.572629194774889,
+        "N_eff": 13.624351404163555
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 1.1656934826852052,
+        "Y_p": 1.1781096445928028,
+        "T_0": 3.950158738840467,
+        "omega_cdm": 3.7960748859271662,
+        "N_eff": 12.272180279790005
+      }
+    },
+    "single_pole_tau_09ms": {
+      "name": "single_pole_tau_09ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 9
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.11181470966517024,
+        "Y_p": -0.11699777921150428,
+        "T_0": 0.030984788721092515,
+        "omega_cdm": 0.03548425711097551,
+        "N_eff": 0.009263838359186235
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.10865969286277459,
+        "Y_p": -0.10750124728457776,
+        "T_0": 0.03204767549265351,
+        "omega_cdm": 0.03336343818574237,
+        "N_eff": 0.010311466487712756
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0290357603566953,
+        "Y_p": 1.0883388069143725,
+        "T_0": 0.9668342007580347,
+        "omega_cdm": 1.0635671573602825,
+        "N_eff": 0.8984016357154547
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.894336713831754,
+        "Y_p": 0.8547170781696949,
+        "T_0": 3.2273900880894577,
+        "omega_cdm": 2.818151150445513,
+        "N_eff": 10.794661577923335
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.9203044603327672,
+        "Y_p": 0.9302217651045441,
+        "T_0": 3.120351116352374,
+        "omega_cdm": 2.997293008090944,
+        "N_eff": 9.697941618601096
+      }
+    },
+    "single_pole_tau_10ms": {
+      "name": "single_pole_tau_10ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 10
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.1381270259024592,
+        "Y_p": -0.1445600565301839,
+        "T_0": 0.038192363967237304,
+        "omega_cdm": 0.043865827775243005,
+        "N_eff": 0.011389299545752017
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.13418016578343658,
+        "Y_p": -0.13273053677131183,
+        "T_0": 0.039549523093115733,
+        "omega_cdm": 0.041195465530759444,
+        "N_eff": 0.012718272213090522
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0294146314097774,
+        "Y_p": 1.0891243269757414,
+        "T_0": 0.9656845640671033,
+        "omega_cdm": 1.064821751862221,
+        "N_eff": 0.8955068231696885
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.7239712818447038,
+        "Y_p": 0.6917540183662019,
+        "T_0": 2.6183244400839754,
+        "omega_cdm": 2.2796788541726323,
+        "N_eff": 8.780171212311123
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.7452666302514299,
+        "Y_p": 0.7534061296858542,
+        "T_0": 2.528475495508736,
+        "omega_cdm": 2.427451631183363,
+        "N_eff": 7.862703229222686
+      }
+    },
+    "single_pole_tau_11ms": {
+      "name": "single_pole_tau_11ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 11
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.16711796472428975,
+        "Y_p": -0.1749471251348636,
+        "T_0": 0.04608840736458946,
+        "omega_cdm": 0.05312105400079234,
+        "N_eff": 0.013699437989974157
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.16227026990214702,
+        "Y_p": -0.1604905864828462,
+        "T_0": 0.047795130621306484,
+        "omega_cdm": 0.04981617585628106,
+        "N_eff": 0.01535840009375061
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0298742020030287,
+        "Y_p": 1.0900771750470397,
+        "T_0": 0.9642908548521429,
+        "omega_cdm": 1.0663414661544035,
+        "N_eff": 0.8919834036325509
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.5983797143830673,
+        "Y_p": 0.5716012762308144,
+        "T_0": 2.1697430160459783,
+        "omega_cdm": 1.8824927682818273,
+        "N_eff": 7.299569520529554
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.6162558308450616,
+        "Y_p": 0.6230895044469686,
+        "T_0": 2.092263347752443,
+        "omega_cdm": 2.0073800985547052,
+        "N_eff": 6.511094865974378
+      }
+    },
+    "single_pole_tau_12ms": {
+      "name": "single_pole_tau_12ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 12
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.19867964849578212,
+        "Y_p": -0.20805491376961122,
+        "T_0": 0.05462567248361595,
+        "omega_cdm": 0.06322569798834607,
+        "N_eff": 0.016171718303839032
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.19281326412524058,
+        "Y_p": -0.1906627222543721,
+        "T_0": 0.05674683790419216,
+        "omega_cdm": 0.05919117782470621,
+        "N_eff": 0.01821669871930793
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0304252116531312,
+        "Y_p": 1.091219674772268,
+        "T_0": 0.9626205529873321,
+        "omega_cdm": 1.0681608359878905,
+        "N_eff": 0.8877414372944854
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.5033228151806548,
+        "Y_p": 0.48064233710305254,
+        "T_0": 1.8306410786978105,
+        "omega_cdm": 1.5816353663415827,
+        "N_eff": 6.183634795089204
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.5186365183623761,
+        "Y_p": 0.5244863747753759,
+        "T_0": 1.7622127274974122,
+        "omega_cdm": 1.6894409551394385,
+        "N_eff": 5.489468840696681
+      }
+    },
+    "single_pole_tau_13ms": {
+      "name": "single_pole_tau_13ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 13
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.23265810716855695,
+        "Y_p": -0.24373314437024896,
+        "T_0": 0.06374172246319798,
+        "omega_cdm": 0.07414341444073659,
+        "N_eff": 0.018777131764253604
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.2256454340794197,
+        "Y_p": -0.22308160173165875,
+        "T_0": 0.06635329211616439,
+        "omega_cdm": 0.06927260200257623,
+        "N_eff": 0.021272650507632527
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0310782849107818,
+        "Y_p": 1.0925739392145464,
+        "T_0": 0.9606414456664132,
+        "omega_cdm": 1.0703136925328605,
+        "N_eff": 0.8826888665103795
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.4298152392667394,
+        "Y_p": 0.4102847819830876,
+        "T_0": 1.5688311538448958,
+        "omega_cdm": 1.3487374536808092,
+        "N_eff": 5.32562700499189
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.443173159731667,
+        "Y_p": 0.44826646045104335,
+        "T_0": 1.5070842276360679,
+        "omega_cdm": 1.4435721643064747,
+        "N_eff": 4.700871664493358
+      }
+    },
+    "single_pole_tau_14ms": {
+      "name": "single_pole_tau_14ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 14
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.26884690411647366,
+        "Y_p": -0.28177870371196256,
+        "T_0": 0.07335769189264396,
+        "omega_cdm": 0.08582382532817831,
+        "N_eff": 0.02147981444097508
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.26055006394132074,
+        "Y_p": -0.25752945000842614,
+        "T_0": 0.07654799794961441,
+        "omega_cdm": 0.07999746334468913,
+        "N_eff": 0.024499813278587444
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0318435545539588,
+        "Y_p": 1.094161089936483,
+        "T_0": 0.958322802131672,
+        "omega_cdm": 1.0728318341593512,
+        "N_eff": 0.8767338018754695
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.37195890474779875,
+        "Y_p": 0.3548884237263763,
+        "T_0": 1.3631835656218028,
+        "omega_cdm": 1.1651776137641732,
+        "N_eff": 4.655533700013681
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.38380339842296607,
+        "Y_p": 0.38830510451029226,
+        "T_0": 1.30636989442653,
+        "omega_cdm": 1.250039636496034,
+        "N_eff": 4.081663760572366
+      }
+    },
+    "single_pole_tau_15ms": {
+      "name": "single_pole_tau_15ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 15
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.30698241166437623,
+        "Y_p": -0.321930603048761,
+        "T_0": 0.08337781859947875,
+        "omega_cdm": 0.09820092556376195,
+        "N_eff": 0.024237061820542558
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.2972532172421883,
+        "Y_p": -0.2937321531802216,
+        "T_0": 0.08724846980224021,
+        "omega_cdm": 0.09128653446535134,
+        "N_eff": 0.027865528501858302
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0327303250489668,
+        "Y_p": 1.0960005554830696,
+        "T_0": 0.9556364574469353,
+        "omega_cdm": 1.0757438228858938,
+        "N_eff": 0.8697865471644017
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.3257515616540598,
+        "Y_p": 0.31062595184482533,
+        "T_0": 1.1993597539456995,
+        "omega_cdm": 1.018320340932733,
+        "N_eff": 4.125912651476724
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.33641351615220566,
+        "Y_p": 0.3404462157693858,
+        "T_0": 1.1461519064650962,
+        "omega_cdm": 1.095451816477445,
+        "N_eff": 3.588663319029861
+      }
+    },
+    "single_pole_tau_16ms": {
+      "name": "single_pole_tau_16ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 16
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.34674123987012645,
+        "Y_p": -0.36386703157737976,
+        "T_0": 0.0936898704147149,
+        "omega_cdm": 0.11119193926279194,
+        "N_eff": 0.026999804722549977
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.3354218239788681,
+        "Y_p": -0.33135768963279943,
+        "T_0": 0.09835610900719735,
+        "omega_cdm": 0.1030438484738311,
+        "N_eff": 0.03133096001296976
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0337468079953303,
+        "Y_p": 1.0981095141646062,
+        "T_0": 0.9525577146190177,
+        "omega_cdm": 1.0790740146999664,
+        "N_eff": 0.8617611688685294
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.2883994994003467,
+        "Y_p": 0.2748256679548448,
+        "T_0": 1.0673512468034543,
+        "omega_cdm": 0.8993457678947319,
+        "N_eff": 3.703730490927624
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.2981320619325596,
+        "Y_p": 0.301788680717858,
+        "T_0": 1.0167136643508576,
+        "omega_cdm": 0.9704606483655925,
+        "N_eff": 3.1917311170358014
+      }
+    },
+    "single_pole_tau_17ms": {
+      "name": "single_pole_tau_17ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 17
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.38774016289757895,
+        "Y_p": -0.4072048550357881,
+        "T_0": 0.10416651046470068,
+        "omega_cdm": 0.12469671588724134,
+        "N_eff": 0.029713568437534445
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.37466439402035095,
+        "Y_p": -0.3700171930075564,
+        "T_0": 0.1097568662954379,
+        "omega_cdm": 0.11515689961478759,
+        "N_eff": 0.03485149860042964
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0348999506916523,
+        "Y_p": 1.1005025245609932,
+        "T_0": 0.9490660036184945,
+        "omega_cdm": 1.082841899220676,
+        "N_eff": 0.8525764925691932
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.25790467320357235,
+        "Y_p": 0.24557663977560207,
+        "T_0": 0.9600014395594773,
+        "omega_cdm": 0.8019457392159898,
+        "N_eff": 3.365465854773576
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.2669055335815237,
+        "Y_p": 0.2702577120462557,
+        "T_0": 0.9111047297107147,
+        "omega_cdm": 0.8683804473245713,
+        "N_eff": 2.8693170743242367
+      }
+    },
+    "single_pole_tau_18ms": {
+      "name": "single_pole_tau_18ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 18
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.42953869034431635,
+        "Y_p": -0.45150171846950843,
+        "T_0": 0.11466755694319972,
+        "omega_cdm": 0.13859771828208364,
+        "N_eff": 0.03231988899946961
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.41453446341780015,
+        "Y_p": -0.40926872153085203,
+        "T_0": 0.1213226797978149,
+        "omega_cdm": 0.12749755379431507,
+        "N_eff": 0.03837753353551016
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0361953667321353,
+        "Y_p": 1.1031913623418024,
+        "T_0": 0.9451452699057918,
+        "omega_cdm": 1.0870617839905843,
+        "N_eff": 0.8421564916245724
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.23280789891090006,
+        "Y_p": 0.22148309941981623,
+        "T_0": 0.8720862523436751,
+        "omega_cdm": 0.7215125994821437,
+        "N_eff": 3.0940700322838692
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.24123446619011799,
+        "Y_p": 0.24433824218463193,
+        "T_0": 0.8242481963524932,
+        "omega_cdm": 0.7843287735647432,
+        "N_eff": 2.6056911632289106
+      }
+    },
+    "single_pole_tau_19ms": {
+      "name": "single_pole_tau_19ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 19
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.4716442244990854,
+        "Y_p": -0.49626071025303803,
+        "T_0": 0.1250430126910144,
+        "omega_cdm": 0.1527606156122247,
+        "N_eff": 0.03475811467085755
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.4545366616116361,
+        "Y_p": -0.4486235879193641,
+        "T_0": 0.1329136123602003,
+        "omega_cdm": 0.13992362733420344,
+        "N_eff": 0.04185555712706259
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0376373664267071,
+        "Y_p": 1.1061850594049376,
+        "T_0": 0.9407840963056792,
+        "omega_cdm": 1.0917428208701343,
+        "N_eff": 0.8304301043070804
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.21202422250840883,
+        "Y_p": 0.20150698601348285,
+        "T_0": 0.7997248134696135,
+        "omega_cdm": 0.6546189906293981,
+        "N_eff": 2.8770260109603583
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.2200042558622955,
+        "Y_p": 0.2229040172938345,
+        "T_0": 0.7523683859332383,
+        "omega_cdm": 0.7146755834248991,
+        "N_eff": 2.3891690103759937
+      }
+    },
+    "single_pole_tau_20ms": {
+      "name": "single_pole_tau_20ms",
+      "family": "single_pole_time_constant",
+      "unit": "ppm fractional time-constant error",
+      "state": {
+        "tau_ms": 20
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.5135195550695121,
+        "Y_p": -0.5409373589524347,
+        "T_0": 0.13513667674703717,
+        "omega_cdm": 0.16703545794673283,
+        "N_eff": 0.036967483533085786
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.49413509165054625,
+        "Y_p": -0.4875549109119293,
+        "T_0": 0.14438055741867298,
+        "omega_cdm": 0.1522810473490987,
+        "N_eff": 0.045229537789455564
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.0392290767170904,
+        "Y_p": 1.1094901247957036,
+        "T_0": 0.9359755853772574,
+        "omega_cdm": 1.0968893427939865,
+        "N_eff": 0.8173305618370497
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.19473455102690998,
+        "Y_p": 0.18486428852623052,
+        "T_0": 0.7399915582295277,
+        "omega_cdm": 0.5986752826569898,
+        "N_eff": 2.7050799903785796
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.2023738076686128,
+        "Y_p": 0.20510510254723646,
+        "T_0": 0.692614031888111,
+        "omega_cdm": 0.6566805373406297,
+        "N_eff": 2.2109445483502856
+      }
+    },
+    "global_frequency_scale": {
+      "name": "global_frequency_scale",
+      "family": "frequency_metrology",
+      "unit": "ppm frequency-scale error",
+      "state": {},
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 7.8360195167679105,
+        "Y_p": -7.888180097137205,
+        "T_0": 2.6523397327054816,
+        "omega_cdm": 2.2725579775225824,
+        "N_eff": 0.9396480079236494
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 7.959597296078811,
+        "Y_p": -7.913648079748881,
+        "T_0": 2.4198790950874933,
+        "omega_cdm": 2.475996404880813,
+        "N_eff": 0.7707631325363263
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 0.9844743678965041,
+        "Y_p": 0.9967817645724165,
+        "T_0": 1.0960629140893436,
+        "omega_cdm": 0.917835733946462,
+        "N_eff": 1.2191138473782197
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.012761581283203156,
+        "Y_p": 0.012677195343992236,
+        "T_0": 0.03770256078696088,
+        "omega_cdm": 0.04400327779932572,
+        "N_eff": 0.10642282977960131
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.012563449667141284,
+        "Y_p": 0.012636397144813806,
+        "T_0": 0.04132437864478696,
+        "omega_cdm": 0.04038778077499418,
+        "N_eff": 0.1297415454614871
+      }
+    },
+    "global_frequency_zero_point": {
+      "name": "global_frequency_zero_point",
+      "family": "frequency_metrology",
+      "unit": "MHz frequency offset",
+      "state": {},
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -34.590505682417046,
+        "Y_p": 40.04420153800462,
+        "T_0": -5.269635307665884,
+        "omega_cdm": -12.894325816295876,
+        "N_eff": -0.8362271070932893
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -30.287861975629667,
+        "Y_p": 30.39122000928012,
+        "T_0": -8.55739762161193,
+        "omega_cdm": -8.842507211563031,
+        "N_eff": -3.4936104802893184
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.1420583503137127,
+        "Y_p": 1.3176240218647661,
+        "T_0": 0.615798814157856,
+        "omega_cdm": 1.4582205598243025,
+        "N_eff": 0.23935899889561768
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.002890966698148959,
+        "Y_p": 0.0024972404532799418,
+        "T_0": 0.018976645282174888,
+        "omega_cdm": 0.007755349246225793,
+        "N_eff": 0.11958473858566752
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.003301652658099881,
+        "Y_p": 0.0032904240096141082,
+        "T_0": 0.011685795661457568,
+        "omega_cdm": 0.011309009719464358,
+        "N_eff": 0.028623683311059522
+      }
+    },
+    "apodization_legendre_P2": {
+      "name": "apodization_legendre_P2",
+      "family": "fts_apodization",
+      "unit": "ppm fractional apodization-weight error",
+      "state": {
+        "legendre_order": 2
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -1.7476471120322032,
+        "Y_p": 1.4484170064797357,
+        "T_0": -0.9385478280470877,
+        "omega_cdm": -0.4229285366276204,
+        "N_eff": -0.30824474271301566
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -2.049685716967744,
+        "Y_p": 2.0077897533026317,
+        "T_0": -0.6426586453609695,
+        "omega_cdm": -0.7474163166754118,
+        "N_eff": -0.07852589561866369
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 0.8526415037997291,
+        "Y_p": 0.7213987441151253,
+        "T_0": 1.460414225844457,
+        "omega_cdm": 0.5658540323401716,
+        "N_eff": 3.9253897110567104
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.05721978957394766,
+        "Y_p": 0.06904089053955682,
+        "T_0": 0.10654758022090156,
+        "omega_cdm": 0.23644656564768027,
+        "N_eff": 0.3244175362728011
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.048787967429434795,
+        "Y_p": 0.04980601172782613,
+        "T_0": 0.15560360188390815,
+        "omega_cdm": 0.133794242604725,
+        "N_eff": 1.2734652589716207
+      }
+    },
+    "apodization_legendre_P4": {
+      "name": "apodization_legendre_P4",
+      "family": "fts_apodization",
+      "unit": "ppm fractional apodization-weight error",
+      "state": {
+        "legendre_order": 4
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 2.092562961749937,
+        "Y_p": -1.7609799584564634,
+        "T_0": 0.9147892290423097,
+        "omega_cdm": 0.9830902188264312,
+        "N_eff": -0.22987190617236913
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 2.163384076020608,
+        "Y_p": -1.860586726325054,
+        "T_0": 0.8173876354427362,
+        "omega_cdm": 1.070320035757092,
+        "N_eff": -0.29808771058547634
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 0.9672637350641218,
+        "Y_p": 0.9464648616163519,
+        "T_0": 1.119162058949933,
+        "omega_cdm": 0.9185011828084124,
+        "N_eff": 0.7711552607146265
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.04778828729548645,
+        "Y_p": 0.05678656336762183,
+        "T_0": 0.10931479823465971,
+        "omega_cdm": 0.1017200640236005,
+        "N_eff": 0.435024886969072
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.046223877261749535,
+        "Y_p": 0.05374648683940439,
+        "T_0": 0.12234097466599826,
+        "omega_cdm": 0.0934299991210245,
+        "N_eff": 0.33547173012798565
+      }
+    },
+    "apodization_legendre_P6": {
+      "name": "apodization_legendre_P6",
+      "family": "fts_apodization",
+      "unit": "ppm fractional apodization-weight error",
+      "state": {
+        "legendre_order": 6
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -2.169581233949947,
+        "Y_p": 2.098061561364686,
+        "T_0": -0.6260077657679327,
+        "omega_cdm": -1.0504228266184032,
+        "N_eff": 0.2516231131523731
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -1.9852751935098871,
+        "Y_p": 1.6824889796517168,
+        "T_0": -0.7541420088462342,
+        "omega_cdm": -0.8794570350841459,
+        "N_eff": 0.142549622906446
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.092836520116999,
+        "Y_p": 1.246998694635726,
+        "T_0": 0.830092686025627,
+        "omega_cdm": 1.194399253987319,
+        "N_eff": 1.7651615488138546
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.04609184410114926,
+        "Y_p": 0.04766304375499589,
+        "T_0": 0.15974242728016091,
+        "omega_cdm": 0.09519975905505329,
+        "N_eff": 0.3974197709708961
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.050370850513275195,
+        "Y_p": 0.05943575334484537,
+        "T_0": 0.1326010205332422,
+        "omega_cdm": 0.11370652119512817,
+        "N_eff": 0.7015100984562344
+      }
+    },
+    "apodization_legendre_P8": {
+      "name": "apodization_legendre_P8",
+      "family": "fts_apodization",
+      "unit": "ppm fractional apodization-weight error",
+      "state": {
+        "legendre_order": 8
+      },
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 1.6566654818945774,
+        "Y_p": -1.9999220527366355,
+        "T_0": 0.22875666878180057,
+        "omega_cdm": 0.5873501320421117,
+        "N_eff": 0.12987384842252023
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 1.4012196795134835,
+        "Y_p": -1.4365743710201655,
+        "T_0": 0.4297063653048103,
+        "omega_cdm": 0.3437320566601082,
+        "N_eff": 0.29096629403912466
+      },
+      "R_abs_mono_over_fsd": {
+        "omega_b": 1.1823024655704144,
+        "Y_p": 1.392146548818364,
+        "T_0": 0.5323557835116849,
+        "omega_cdm": 1.7087441239817205,
+        "N_eff": 0.4463535848762496
+      },
+      "mono_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.06036221620652053,
+        "Y_p": 0.050001948757534276,
+        "T_0": 0.4371457257728515,
+        "omega_cdm": 0.1702561973593465,
+        "N_eff": 0.7699779533341365
+      },
+      "fsd_unit_for_abs_bias_0p1sigma": {
+        "omega_b": 0.07136639704826366,
+        "Y_p": 0.06961004039699403,
+        "T_0": 0.23271705535259046,
+        "omega_cdm": 0.2909242768092555,
+        "N_eff": 0.3436824197463695
+      }
+    }
+  },
+  "interpretation_limits": [
+    "same-data postprocessed FSD, not an independent instrument",
+    "5 GHz forecast grid retained; not nominal PIXIE channelization",
+    "linearized one-error-at-a-time basis audit, not time-ordered simulation",
+    "amplitudes do not affect R in the linear regime; stated units set materiality"
+  ]
+}

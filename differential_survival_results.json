@@ -1,0 +1,241 @@
+{
+  "input": "CRRfast_reference\\CRRfast-main\\CRRfast\\table_Taylor_coeff_1.dat",
+  "band_ghz": [
+    20.0,
+    600.0
+  ],
+  "bin_width_ghz": 5.0,
+  "channels": 116,
+  "parameters": [
+    "omega_b",
+    "Y_p",
+    "T_0",
+    "omega_cdm",
+    "N_eff"
+  ],
+  "fiducial": {
+    "omega_b": 0.02242,
+    "Y_p": 0.2437,
+    "T_0": 2.7255,
+    "omega_cdm": 0.11933,
+    "N_eff": 2.99
+  },
+  "foreground_mode_count": 10,
+  "offline_fsd_ceiling": {
+    "definition": "same channel data, exact adjacent difference, full induced covariance",
+    "mono_parameter_rank": 5,
+    "fsd_parameter_rank": 5,
+    "mono_design_condition": 2698.1812851162604,
+    "fsd_design_condition": 2678.6297652273583,
+    "Q_mono_error_over_fsd_error": {
+      "omega_b": 0.9860250728700239,
+      "Y_p": 0.9454468042550995,
+      "T_0": 0.9893034286716353,
+      "omega_cdm": 0.985670478763232,
+      "N_eff": 0.9932301524434292
+    }
+  },
+  "optimistic_hardware_fsd": {
+    "definition": "monopole-only coherent modes cancel perfectly in FSD; no FSD-specific penalty",
+    "systematic_amplitude_definition": "sqrt of covariance eigenmode variance in units of per-channel white sigma; not a fractional gain or absolute calibration error",
+    "families": {
+      "smooth": {
+        "instrument_mode_count": 5,
+        "threshold_systematic_eigenamplitude_relative_to_white": {
+          "omega_b": {
+            "Q_ge_1": 6.309573444801936,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9860254856480738,
+            "Q_saturation_at_1e6": 1.3559123597885574
+          },
+          "Y_p": {
+            "Q_ge_1": 12.589254117941687,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9454473082880746,
+            "Q_saturation_at_1e6": 1.4245864250778997
+          },
+          "T_0": {
+            "Q_ge_1": 70.79457843841388,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.989303442770695,
+            "Q_saturation_at_1e6": 1.0614171212957566
+          },
+          "omega_cdm": {
+            "Q_ge_1": 19.952623149688787,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9856705409896116,
+            "Q_saturation_at_1e6": 1.074016235121954
+          },
+          "N_eff": {
+            "Q_ge_1": 223.87211385683423,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9932301527549459,
+            "Q_saturation_at_1e6": 1.095096305040416
+          }
+        }
+      },
+      "smooth_plus_ripple": {
+        "instrument_mode_count": 17,
+        "threshold_systematic_eigenamplitude_relative_to_white": {
+          "omega_b": {
+            "Q_ge_1": 0.2818382931264455,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9862416238495182,
+            "Q_saturation_at_1e6": 4.582358516796677
+          },
+          "Y_p": {
+            "Q_ge_1": 0.8912509381337459,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9455643639075225,
+            "Q_saturation_at_1e6": 2.815188084740282
+          },
+          "T_0": {
+            "Q_ge_1": 0.223872113856834,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9895680977696115,
+            "Q_saturation_at_1e6": 3.051331223581282
+          },
+          "omega_cdm": {
+            "Q_ge_1": 0.31622776601683794,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9858549734720353,
+            "Q_saturation_at_1e6": 2.8994347079387093
+          },
+          "N_eff": {
+            "Q_ge_1": 0.19952623149688808,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9934167696574454,
+            "Q_saturation_at_1e6": 1.97345078104286
+          }
+        }
+      },
+      "flexible_20": {
+        "instrument_mode_count": 24,
+        "threshold_systematic_eigenamplitude_relative_to_white": {
+          "omega_b": {
+            "Q_ge_1": 0.19952623149688808,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9864249966863821,
+            "Q_saturation_at_1e6": 4.615686379786645
+          },
+          "Y_p": {
+            "Q_ge_1": 0.5011872336272725,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9457359464571673,
+            "Q_saturation_at_1e6": 2.618337658932125
+          },
+          "T_0": {
+            "Q_ge_1": 0.19952623149688808,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9896211559779398,
+            "Q_saturation_at_1e6": 3.1062847524127224
+          },
+          "omega_cdm": {
+            "Q_ge_1": 0.223872113856834,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9859656024775715,
+            "Q_saturation_at_1e6": 2.576145222117623
+          },
+          "N_eff": {
+            "Q_ge_1": 0.1778279410038923,
+            "Q_ge_5": null,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9934760719602798,
+            "Q_saturation_at_1e6": 1.781543445032182
+          }
+        }
+      },
+      "flexible_40": {
+        "instrument_mode_count": 39,
+        "threshold_systematic_eigenamplitude_relative_to_white": {
+          "omega_b": {
+            "Q_ge_1": 0.1778279410038923,
+            "Q_ge_5": 7.07945784384138,
+            "Q_ge_13": 39.81071705534978,
+            "Q_at_systematic_0p03": 0.9864961728327505,
+            "Q_saturation_at_1e6": 16.004295126860985
+          },
+          "Y_p": {
+            "Q_ge_1": 0.3981071705534973,
+            "Q_ge_5": 12.589254117941687,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9458432611006624,
+            "Q_saturation_at_1e6": 11.007533807760003
+          },
+          "T_0": {
+            "Q_ge_1": 0.1778279410038923,
+            "Q_ge_5": 11.220184543019629,
+            "Q_ge_13": 63.09573444801943,
+            "Q_at_systematic_0p03": 0.9897223810234034,
+            "Q_saturation_at_1e6": 14.567138784442198
+          },
+          "omega_cdm": {
+            "Q_ge_1": 0.1778279410038923,
+            "Q_ge_5": 11.220184543019629,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.9861305310501229,
+            "Q_saturation_at_1e6": 9.59016196696774
+          },
+          "N_eff": {
+            "Q_ge_1": 0.12589254117941676,
+            "Q_ge_5": 39.81071705534978,
+            "Q_ge_13": null,
+            "Q_at_systematic_0p03": 0.993681715233888,
+            "Q_saturation_at_1e6": 5.323325934967076
+          }
+        }
+      }
+    },
+    "monopole_only_uncorrelated_floor": {
+      "definition": "extra diagonal monopole variance; absent from optimistically perfect FSD",
+      "threshold_floor_sigma_relative_to_white": {
+        "omega_b": {
+          "Q_ge_1": 0.1778279410038923,
+          "Q_ge_5": 5.011872336272725,
+          "Q_ge_13": 14.125375446227554
+        },
+        "Y_p": {
+          "Q_ge_1": 0.3548133892335757,
+          "Q_ge_5": 5.623413251903491,
+          "Q_ge_13": 14.125375446227554
+        },
+        "T_0": {
+          "Q_ge_1": 0.15848931924611143,
+          "Q_ge_5": 5.011872336272725,
+          "Q_ge_13": 14.125375446227554
+        },
+        "omega_cdm": {
+          "Q_ge_1": 0.1778279410038923,
+          "Q_ge_5": 5.011872336272725,
+          "Q_ge_13": 14.125375446227554
+        },
+        "N_eff": {
+          "Q_ge_1": 0.12589254117941676,
+          "Q_ge_5": 5.011872336272725,
+          "Q_ge_13": 14.125375446227554
+        }
+      }
+    }
+  },
+  "limitations": [
+    "not a PIXIE end-to-end simulation",
+    "no photon-loading or detector-allocation penalty for hardware FSD",
+    "no FSD-specific relative-gain, bandpass, beam, or offset residual",
+    "coherent systematic shapes are illustrative and normalized to unit norm",
+    "thresholds are design requirements, not measured instrument performance"
+  ]
+}

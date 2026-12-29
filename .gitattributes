@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve the exact input tables and original reference files.
+*.dat -text
+*results.json -text

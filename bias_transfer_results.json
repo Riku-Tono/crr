@@ -1,0 +1,432 @@
+{
+  "input": "CRRfast_reference\\CRRfast-main\\CRRfast\\table_Taylor_coeff_1.dat",
+  "band_ghz": [
+    20.0,
+    600.0
+  ],
+  "bin_width_ghz": 5.0,
+  "channels": 116,
+  "parameters": [
+    "omega_b",
+    "Y_p",
+    "T_0",
+    "omega_cdm",
+    "N_eff"
+  ],
+  "nuisance_mode_count": 10,
+  "mono_nuisance_rank": 10,
+  "fsd_nuisance_rank": 10,
+  "sigma_fsd_over_mono": {
+    "omega_b": 1.014172993683918,
+    "Y_p": 1.057700967943808,
+    "T_0": 1.0108122250649938,
+    "omega_cdm": 1.0145378415459108,
+    "N_eff": 1.0068159907750398
+  },
+  "success_rule": {
+    "sigma_fsd_over_mono_max": 1.1,
+    "R_min": 10.0,
+    "materiality_min_abs_mono_bias_sigma_per_stated_unit": 0.01
+  },
+  "named_systematics": {
+    "constant_offset": {
+      "unit": "Jy/sr",
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -5.841694607999938e-05,
+        "Y_p": 0.00011913581722618603,
+        "T_0": 5.0980367888647385e-05,
+        "omega_cdm": -5.9169424942437055e-05,
+        "N_eff": 4.043690815552884e-05
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 0.0,
+        "Y_p": 0.0,
+        "T_0": 0.0,
+        "omega_cdm": 0.0,
+        "N_eff": 0.0
+      },
+      "bias_reduction_R_abs_mono_over_fsd": {
+        "omega_b": null,
+        "Y_p": null,
+        "T_0": null,
+        "omega_cdm": null,
+        "N_eff": null
+      },
+      "mono_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 1711.8320403647,
+        "Y_p": 839.3781343703246,
+        "T_0": 1961.5393952908018,
+        "omega_cdm": 1690.0620564976753,
+        "N_eff": 2472.988281284489
+      },
+      "fsd_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": null,
+        "Y_p": null,
+        "T_0": null,
+        "omega_cdm": null,
+        "N_eff": null
+      }
+    },
+    "calibrator_temperature": {
+      "unit": "uK",
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 1.0556266781246918e-13,
+        "Y_p": -7.497170241543669e-14,
+        "T_0": 1.808312043580756e-14,
+        "omega_cdm": 5.834857694621935e-14,
+        "N_eff": -3.258781415927771e-14
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 3.017408871884586e-14,
+        "Y_p": -6.577978198979333e-14,
+        "T_0": -1.91928443425721e-14,
+        "omega_cdm": 7.707478231495e-14,
+        "N_eff": -7.009521137737716e-14
+      },
+      "bias_reduction_R_abs_mono_over_fsd": {
+        "omega_b": null,
+        "Y_p": null,
+        "T_0": null,
+        "omega_cdm": null,
+        "N_eff": null
+      },
+      "mono_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": null,
+        "Y_p": null,
+        "T_0": null,
+        "omega_cdm": null,
+        "N_eff": null
+      },
+      "fsd_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": null,
+        "Y_p": null,
+        "T_0": null,
+        "omega_cdm": null,
+        "N_eff": null
+      }
+    },
+    "common_gain_cmb": {
+      "unit": "ppm",
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 2.584382721678659,
+        "Y_p": -2.59029833277037,
+        "T_0": 0.8899474577674062,
+        "omega_cdm": 0.7358953119784474,
+        "N_eff": 0.32643595243202306
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 2.639544096702112,
+        "Y_p": -2.6274811535090694,
+        "T_0": 0.8005051261985627,
+        "omega_cdm": 0.8177707385351174,
+        "N_eff": 0.26058065764817206
+      },
+      "bias_reduction_R_abs_mono_over_fsd": {
+        "omega_b": 0.9791019308628438,
+        "Y_p": 0.9858484919334091,
+        "T_0": 1.1117323657795761,
+        "omega_cdm": 0.899879730713605,
+        "N_eff": 1.2527251845099217
+      },
+      "mono_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 0.03869395935871528,
+        "Y_p": 0.03860559177098656,
+        "T_0": 0.11236618423616608,
+        "omega_cdm": 0.1358888939394803,
+        "N_eff": 0.3063388062956208
+      },
+      "fsd_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 0.03788533032084654,
+        "Y_p": 0.038059264427623925,
+        "T_0": 0.12492112383449663,
+        "omega_cdm": 0.12228366128522918,
+        "N_eff": 0.38375833763923073
+      }
+    },
+    "frequency_gain_slope_cmb": {
+      "unit": "ppm",
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 0.40048893817199366,
+        "Y_p": -0.9617525010306882,
+        "T_0": -0.5888032085050766,
+        "omega_cdm": 0.5483333167621063,
+        "N_eff": -0.46388995571097247
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -0.1775722906752431,
+        "Y_p": 0.2101549989440999,
+        "T_0": -0.08125527600637258,
+        "omega_cdm": -0.03915395492089417,
+        "N_eff": -0.06158717643758988
+      },
+      "bias_reduction_R_abs_mono_over_fsd": {
+        "omega_b": 2.2553571655187827,
+        "Y_p": 4.576396021331424,
+        "T_0": 7.246338175737644,
+        "omega_cdm": 14.004544824908427,
+        "N_eff": 7.532249123014448
+      },
+      "mono_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 0.2496947867185637,
+        "Y_p": 0.10397685464070255,
+        "T_0": 0.16983603104659,
+        "omega_cdm": 0.18237082618013686,
+        "N_eff": 0.215568366525067
+      },
+      "fsd_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 0.5631509264183968,
+        "Y_p": 0.4758392638882669,
+        "T_0": 1.2306893153886689,
+        "omega_cdm": 2.5540204099953097,
+        "N_eff": 1.623714639708093
+      }
+    },
+    "null_gain_crr": {
+      "unit": "ppm",
+      "mono_bias_sigma_per_unit": {
+        "omega_b": 3.306789637139769e-07,
+        "Y_p": 4.615148844155078e-08,
+        "T_0": 1.2034117718606094e-07,
+        "omega_cdm": -1.990476808231371e-08,
+        "N_eff": 4.675366617692927e-08
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": 3.242294506631572e-07,
+        "Y_p": 4.720897257451421e-08,
+        "T_0": 1.2065479718184177e-07,
+        "omega_cdm": -2.1470725586407506e-08,
+        "N_eff": 4.7711968913977806e-08
+      },
+      "bias_reduction_R_abs_mono_over_fsd": {
+        "omega_b": 1.019891817469475,
+        "Y_p": 0.977599933332709,
+        "T_0": 0.9974006835773951,
+        "omega_cdm": 0.9270654595350444,
+        "N_eff": 0.9799148356510647
+      },
+      "mono_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 302408.1086890538,
+        "Y_p": 2166777.353814849,
+        "T_0": 830970.7644407434,
+        "omega_cdm": 5023921.8857744215,
+        "N_eff": 2138869.7010748065
+      },
+      "fsd_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 308423.5555883857,
+        "Y_p": 2118241.39663622,
+        "T_0": 828810.808486028,
+        "omega_cdm": 4657504.45170363,
+        "N_eff": 2095910.151607761
+      }
+    },
+    "thermal_4p5K_temperature": {
+      "unit": "uK",
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -1.0307460385222522,
+        "Y_p": 1.0956417083986072,
+        "T_0": -0.30346804781036313,
+        "omega_cdm": -0.3427770470973006,
+        "N_eff": -0.08522641447652755
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -0.9981650281948489,
+        "Y_p": 1.0003274069975816,
+        "T_0": -0.3161372414183188,
+        "omega_cdm": -0.319461293867784,
+        "N_eff": -0.0973233111671693
+      },
+      "bias_reduction_R_abs_mono_over_fsd": {
+        "omega_b": 1.032640905468633,
+        "Y_p": 1.0952831050456824,
+        "T_0": 0.959925020060539,
+        "omega_cdm": 1.0729845952454145,
+        "N_eff": 0.8757040163803791
+      },
+      "mono_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 0.09701710825235557,
+        "Y_p": 0.09127071307476992,
+        "T_0": 0.3295239835677524,
+        "omega_cdm": 0.29173481960597564,
+        "N_eff": 1.1733451490856897
+      },
+      "fsd_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 0.10018383451166082,
+        "Y_p": 0.09996727001626755,
+        "T_0": 0.3163183165367035,
+        "omega_cdm": 0.3130269673339118,
+        "N_eff": 1.0275030596547732
+      }
+    },
+    "band_center_cmb": {
+      "unit": "MHz",
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -34.590505682417046,
+        "Y_p": 40.04420153800462,
+        "T_0": -5.269635307665884,
+        "omega_cdm": -12.894325816295876,
+        "N_eff": -0.8362271070932893
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -30.287861975629667,
+        "Y_p": 30.39122000928012,
+        "T_0": -8.55739762161193,
+        "omega_cdm": -8.842507211563031,
+        "N_eff": -3.4936104802893184
+      },
+      "bias_reduction_R_abs_mono_over_fsd": {
+        "omega_b": 1.1420583503137127,
+        "Y_p": 1.3176240218647661,
+        "T_0": 0.615798814157856,
+        "omega_cdm": 1.4582205598243025,
+        "N_eff": 0.23935899889561768
+      },
+      "mono_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 0.002890966698148959,
+        "Y_p": 0.0024972404532799418,
+        "T_0": 0.018976645282174888,
+        "omega_cdm": 0.007755349246225793,
+        "N_eff": 0.11958473858566752
+      },
+      "fsd_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 0.003301652658099881,
+        "Y_p": 0.0032904240096141082,
+        "T_0": 0.011685795661457568,
+        "omega_cdm": 0.011309009719464358,
+        "N_eff": 0.028623683311059522
+      }
+    },
+    "band_center_crr": {
+      "unit": "MHz",
+      "mono_bias_sigma_per_unit": {
+        "omega_b": -9.94696484892413e-06,
+        "Y_p": -1.1250812667551255e-06,
+        "T_0": -3.175856863194385e-05,
+        "omega_cdm": -9.962626794591367e-06,
+        "N_eff": 8.919087946143646e-06
+      },
+      "fsd_bias_sigma_per_unit": {
+        "omega_b": -9.783927425289463e-06,
+        "Y_p": -1.1106932525341878e-06,
+        "T_0": -3.143990090131554e-05,
+        "omega_cdm": -9.795537034629418e-06,
+        "N_eff": 8.841952158294318e-06
+      },
+      "bias_reduction_R_abs_mono_over_fsd": {
+        "omega_b": 1.0166638014110005,
+        "Y_p": 1.0129540844766183,
+        "T_0": 1.0101357740162271,
+        "omega_cdm": 1.0170577436817654,
+        "N_eff": 1.0087238413495565
+      },
+      "mono_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 10053.317923488597,
+        "Y_p": 88882.46827574728,
+        "T_0": 3148.7565185609974,
+        "omega_cdm": 10037.513405027801,
+        "N_eff": 11211.908729214527
+      },
+      "fsd_unit_required_for_abs_bias_0p1sigma": {
+        "omega_b": 10220.844416887265,
+        "Y_p": 90033.85927828166,
+        "T_0": 3180.6716030652537,
+        "omega_cdm": 10208.73073589305,
+        "N_eff": 11309.7196421939
+      }
+    }
+  },
+  "ripple_scan": {
+    "period_range_ghz": [
+      10.0,
+      2000.0
+    ],
+    "period_samples": 48,
+    "phase_samples": 24,
+    "results": {
+      "omega_b": {
+        "max_R": 3141.4936053629212,
+        "period_ghz": 43.2967307803663,
+        "phase_rad": 3.4033920413889422,
+        "mono_bias_sigma_per_jy_sr": -0.07459870581525303,
+        "fsd_bias_sigma_per_jy_sr": 2.3746254230122813e-05,
+        "mono_jy_sr_required_for_abs_bias_0p1sigma": 1.3405058292519765,
+        "fsd_jy_sr_required_for_abs_bias_0p1sigma": 4211.190490546804,
+        "material_success": true
+      },
+      "Y_p": {
+        "max_R": 549.561345888816,
+        "period_ghz": 27.581810169123695,
+        "phase_rad": 5.759586531581287,
+        "mono_bias_sigma_per_jy_sr": 0.11794193555351087,
+        "fsd_bias_sigma_per_jy_sr": 0.00021461104649338306,
+        "mono_jy_sr_required_for_abs_bias_0p1sigma": 0.8478748422322566,
+        "fsd_jy_sr_required_for_abs_bias_0p1sigma": 465.9592394424265,
+        "material_success": true
+      },
+      "T_0": {
+        "max_R": 128.2966037726239,
+        "period_ghz": 1786.7834066534033,
+        "phase_rad": 1.5707963267948966,
+        "mono_bias_sigma_per_jy_sr": 4.476231041592809e-05,
+        "fsd_bias_sigma_per_jy_sr": -3.4889707988887177e-07,
+        "mono_jy_sr_required_for_abs_bias_0p1sigma": 2234.02230740119,
+        "fsd_jy_sr_required_for_abs_bias_0p1sigma": 286617.4747918535,
+        "material_success": false
+      },
+      "omega_cdm": {
+        "max_R": 576.6050792011521,
+        "period_ghz": 1786.7834066534033,
+        "phase_rad": 1.5707963267948966,
+        "mono_bias_sigma_per_jy_sr": -5.2454163563141644e-05,
+        "fsd_bias_sigma_per_jy_sr": -9.09706928628055e-08,
+        "mono_jy_sr_required_for_abs_bias_0p1sigma": 1906.4263579310555,
+        "fsd_jy_sr_required_for_abs_bias_0p1sigma": 1099255.1211060002,
+        "material_success": false
+      },
+      "N_eff": {
+        "max_R": 114.51677659063783,
+        "period_ghz": 1596.2974711459688,
+        "phase_rad": 4.71238898038469,
+        "mono_bias_sigma_per_jy_sr": -3.547031078055272e-05,
+        "fsd_bias_sigma_per_jy_sr": -3.097389905354055e-07,
+        "mono_jy_sr_required_for_abs_bias_0p1sigma": 2819.259200142868,
+        "fsd_jy_sr_required_for_abs_bias_0p1sigma": 322852.4759738611,
+        "material_success": false
+      }
+    }
+  },
+  "successes": [
+    {
+      "parameter": "omega_cdm",
+      "systematic": "frequency_gain_slope_cmb",
+      "unit": "ppm",
+      "sigma_penalty": 1.0145378415459108,
+      "R": 14.004544824908427,
+      "mono_bias_sigma_per_unit": 0.5483333167621063,
+      "fsd_bias_sigma_per_unit": -0.03915395492089417
+    },
+    {
+      "parameter": "omega_b",
+      "systematic": "ripple_scan",
+      "unit": "Jy/sr",
+      "sigma_penalty": 1.014172993683918,
+      "R": 3141.4936053629212,
+      "period_ghz": 43.2967307803663,
+      "phase_rad": 3.4033920413889422,
+      "mono_bias_sigma_per_unit": -0.07459870581525303,
+      "fsd_bias_sigma_per_unit": 2.3746254230122813e-05
+    },
+    {
+      "parameter": "Y_p",
+      "systematic": "ripple_scan",
+      "unit": "Jy/sr",
+      "sigma_penalty": 1.057700967943808,
+      "R": 549.561345888816,
+      "period_ghz": 27.581810169123695,
+      "phase_rad": 5.759586531581287,
+      "mono_bias_sigma_per_unit": 0.11794193555351087,
+      "fsd_bias_sigma_per_unit": 0.00021461104649338306
+    }
+  ],
+  "success_count": 3,
+  "interpretation_limit": "postprocessed FSD from the same channels is correlated with monopole; this tests robustness projection, not independent replication"
+}

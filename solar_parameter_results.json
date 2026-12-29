@@ -1,0 +1,322 @@
+{
+  "input": "CRRfast_reference\\CRRfast-main\\CRRfast\\table_Taylor_coeff_1.dat",
+  "input_rows": 4828,
+  "parameters": [
+    "omega_b",
+    "Y_p",
+    "T_0",
+    "omega_cdm",
+    "N_eff"
+  ],
+  "fiducial": {
+    "omega_b": 0.02242,
+    "Y_p": 0.2437,
+    "T_0": 2.7255,
+    "omega_cdm": 0.11933,
+    "N_eff": 2.99
+  },
+  "assumptions": [
+    "same white noise per effective sample in monopole and solar-dipole channels",
+    "uniform full-sky coverage, giving dipole RMS beta_sun/sqrt(3)",
+    "top-hat bins with band-specific widths",
+    "CRRfast first derivatives converted to logarithmic parameter responses",
+    "linear smooth nuisance amplitudes with no external priors",
+    "relative information test, not an absolute mission forecast"
+  ],
+  "bands": {
+    "1_20_ghz": {
+      "frequency_min_ghz": 1.0,
+      "frequency_max_ghz": 20.0,
+      "bin_width_ghz": 0.1,
+      "bins": 190,
+      "total_crr_white_solar_over_monopole": 0.002057200197777012,
+      "total_crr_white_dipole_noise_advantage_needed": 486.097561666866,
+      "cases": {
+        "white_no_nuisance": {
+          "mono_nuisance_rank": 0,
+          "dipole_nuisance_rank": 0,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 1514.2272466020029,
+          "dipole_design_condition": 1256.8554570583788,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.0022140111067824064,
+            "Y_p": 0.011922459014516143,
+            "T_0": 0.014302483872935598,
+            "omega_cdm": 0.010935797985317448,
+            "N_eff": 0.012323138468262537
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 329.23977040202067,
+            "Y_p": 64.73366503267366,
+            "T_0": 80.65712675524924,
+            "omega_cdm": 69.30634891131842,
+            "N_eff": 59.589526232964474
+          }
+        },
+        "equal_smooth_degree_6": {
+          "mono_nuisance_rank": 8,
+          "dipole_nuisance_rank": 8,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 1868.4282315022433,
+          "dipole_design_condition": 1502.192514999637,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.012609453513163638,
+            "Y_p": 0.016673651385484992,
+            "T_0": 0.016072791985048494,
+            "omega_cdm": 0.013003441192602671,
+            "N_eff": 0.0146721122076325
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 52.44413520642558,
+            "Y_p": 51.027338878211815,
+            "T_0": 60.71050694455892,
+            "omega_cdm": 47.810491092817855,
+            "N_eff": 51.58345941083933
+          }
+        },
+        "dipole_favored_12_vs_3": {
+          "mono_nuisance_rank": 14,
+          "dipole_nuisance_rank": 5,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 2412.517246392237,
+          "dipole_design_condition": 1463.189757250885,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.0163622419074393,
+            "Y_p": 0.02628196160632667,
+            "T_0": 0.02105952263037242,
+            "omega_cdm": 0.019066629330120332,
+            "N_eff": 0.016900761774044388
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 37.71351209566571,
+            "Y_p": 34.77505094995154,
+            "T_0": 32.639739836434295,
+            "omega_cdm": 33.37245752154953,
+            "N_eff": 28.8331821433267
+          }
+        },
+        "dipole_strongly_favored_20_vs_1": {
+          "mono_nuisance_rank": 21,
+          "dipole_nuisance_rank": 3,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 1622.8010689596701,
+          "dipole_design_condition": 1401.4522717365764,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.036521571581552004,
+            "Y_p": 0.034657652944181556,
+            "T_0": 0.03420502322285638,
+            "omega_cdm": 0.028662987701670316,
+            "N_eff": 0.027780975130675303
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 24.158769395588216,
+            "Y_p": 27.807053162162152,
+            "T_0": 20.67400604768773,
+            "omega_cdm": 27.586107855202734,
+            "N_eff": 25.33538684096925
+          }
+        }
+      }
+    },
+    "20_100_ghz": {
+      "frequency_min_ghz": 20.0,
+      "frequency_max_ghz": 100.0,
+      "bin_width_ghz": 1.0,
+      "bins": 80,
+      "total_crr_white_solar_over_monopole": 0.0024742471809851463,
+      "total_crr_white_dipole_noise_advantage_needed": 404.1633381196134,
+      "cases": {
+        "white_no_nuisance": {
+          "mono_nuisance_rank": 0,
+          "dipole_nuisance_rank": 0,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 1337.1297208135281,
+          "dipole_design_condition": 1108.078414921468,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.0027332799913645325,
+            "Y_p": 0.010484007131912042,
+            "T_0": 0.011937483797755812,
+            "omega_cdm": 0.01130919170849192,
+            "N_eff": 0.013247600046299456
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 414.3060675912588,
+            "Y_p": 107.28150604719592,
+            "T_0": 76.3311576526858,
+            "omega_cdm": 78.57388259277961,
+            "N_eff": 69.56251856718976
+          }
+        },
+        "equal_smooth_degree_6": {
+          "mono_nuisance_rank": 8,
+          "dipole_nuisance_rank": 8,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 1530.942299043721,
+          "dipole_design_condition": 1444.7608263281547,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.013441390893879395,
+            "Y_p": 0.02065295517806197,
+            "T_0": 0.012573596379208204,
+            "omega_cdm": 0.014654454711472491,
+            "N_eff": 0.016204586234714206
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 94.36003881013632,
+            "Y_p": 56.191404308741774,
+            "T_0": 104.1271356785325,
+            "omega_cdm": 99.93866931526969,
+            "N_eff": 71.21362125406213
+          }
+        },
+        "dipole_favored_12_vs_3": {
+          "mono_nuisance_rank": 14,
+          "dipole_nuisance_rank": 5,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 1388.0625515300928,
+          "dipole_design_condition": 1098.730455908548,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.055505213477432425,
+            "Y_p": 0.035842386248460666,
+            "T_0": 0.03881492130262216,
+            "omega_cdm": 0.03832720572138295,
+            "N_eff": 0.035436102361712477
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 9.988422235583803,
+            "Y_p": 13.0980807877777,
+            "T_0": 8.937029942007337,
+            "omega_cdm": 12.157447819996515,
+            "N_eff": 22.771988166838288
+          }
+        },
+        "dipole_strongly_favored_20_vs_1": {
+          "mono_nuisance_rank": 21,
+          "dipole_nuisance_rank": 3,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 937.1877083477625,
+          "dipole_design_condition": 1099.6369842295826,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.09234322306689584,
+            "Y_p": 0.059192055330945105,
+            "T_0": 0.09118660766313368,
+            "omega_cdm": 0.054481507781448245,
+            "N_eff": 0.04587295646354661
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 4.7967771210180565,
+            "Y_p": 7.960044051389099,
+            "T_0": 6.360348966714221,
+            "omega_cdm": 8.759165312461636,
+            "N_eff": 13.373404782532493
+          }
+        }
+      }
+    },
+    "100_600_ghz": {
+      "frequency_min_ghz": 100.0,
+      "frequency_max_ghz": 600.0,
+      "bin_width_ghz": 5.0,
+      "bins": 100,
+      "total_crr_white_solar_over_monopole": 0.003363832490103838,
+      "total_crr_white_dipole_noise_advantage_needed": 297.27996353621376,
+      "cases": {
+        "white_no_nuisance": {
+          "mono_nuisance_rank": 0,
+          "dipole_nuisance_rank": 0,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 3036.565952424941,
+          "dipole_design_condition": 2101.093681259453,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.003852116185137477,
+            "Y_p": 0.007479899000467947,
+            "T_0": 0.009520592963754166,
+            "omega_cdm": 0.007972661150147733,
+            "N_eff": 0.008535597915163272
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 248.22393778419246,
+            "Y_p": 96.66521648590764,
+            "T_0": 71.1865764724506,
+            "omega_cdm": 88.42753054191469,
+            "N_eff": 72.19343554936911
+          }
+        },
+        "equal_smooth_degree_6": {
+          "mono_nuisance_rank": 8,
+          "dipole_nuisance_rank": 8,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 3584.786160941394,
+          "dipole_design_condition": 2565.78784943103,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.008690820976152158,
+            "Y_p": 0.013404392547156528,
+            "T_0": 0.011433754657535372,
+            "omega_cdm": 0.01021255428304821,
+            "N_eff": 0.010724997628843713
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 70.51462976586369,
+            "Y_p": 52.92258512093348,
+            "T_0": 80.155332454302,
+            "omega_cdm": 68.81888062469544,
+            "N_eff": 62.202481026217036
+          }
+        },
+        "dipole_favored_12_vs_3": {
+          "mono_nuisance_rank": 14,
+          "dipole_nuisance_rank": 5,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 3459.7880974328714,
+          "dipole_design_condition": 2356.066491482324,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.04149455179651491,
+            "Y_p": 0.025355544448217766,
+            "T_0": 0.023307869755090548,
+            "omega_cdm": 0.03561433068236645,
+            "N_eff": 0.03502864697089372
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 13.935882914785935,
+            "Y_p": 21.22795975094784,
+            "T_0": 13.270539326119607,
+            "omega_cdm": 20.173297315268,
+            "N_eff": 30.0719285719892
+          }
+        },
+        "dipole_strongly_favored_20_vs_1": {
+          "mono_nuisance_rank": 22,
+          "dipole_nuisance_rank": 3,
+          "mono_parameter_rank": 5,
+          "dipole_parameter_rank": 5,
+          "mono_design_condition": 3975.164272600978,
+          "dipole_design_condition": 2370.3141158961307,
+          "dipole_over_monopole_unmarginalized_snr": {
+            "omega_b": 0.13832432189360336,
+            "Y_p": 0.0531268952840705,
+            "T_0": 0.06558778266930225,
+            "omega_cdm": 0.06981013355005804,
+            "N_eff": 0.05982708294342013
+          },
+          "dipole_noise_must_be_lower_by_for_equal_marginalized_error": {
+            "omega_b": 5.325494108638281,
+            "Y_p": 7.478700678627457,
+            "T_0": 4.903603262277996,
+            "omega_cdm": 6.553620319682104,
+            "N_eff": 9.347599048086776
+          }
+        }
+      }
+    }
+  }
+}
