@@ -1,8 +1,8 @@
 # Cosmological recombination radiation
 
-[![DOI 10.5281/zenodo.25771194](https://zenodo.org/badge/doi/10.5281/zenodo.25771194.svg)](https://doi.org/10.5281/zenodo.25771194)
+[![DOI for all versions 10.5281/zenodo.25771193](https://zenodo.org/badge/doi/10.5281/zenodo.25771193.svg)](https://doi.org/10.5281/zenodo.25771193)
 
-[GitHub ZIP](https://github.com/Riku-Tono/crr/releases/download/v1.0.0/crr-v1.0.0.zip) · [Zenodo ZIP](https://zenodo.org/records/25771194/files/Riku-Tono/crr-v1.0.0.zip?download=1) · [Reproduction guide](REPRODUCIBILITY.md) · [Citation](CITATION.cff)
+[GitHub ZIP](https://github.com/Riku-Tono/crr/releases/download/v1.0.1/crr-v1.0.1.zip) · [Zenodo versions](https://doi.org/10.5281/zenodo.25771193) · [Reproduction guide](REPRODUCIBILITY.md) · [Citation](CITATION.cff)
 
 **Can Earth's orbital motion make cosmological recombination radiation (CRR) easier to measure?**
 In the model tested here, the annual Doppler signal reaches only **8.05%** of
@@ -580,13 +580,13 @@ Please cite the sources of the two input tables alongside this software.
 
 ## 10. Release verification
 
-**Cite v1.0.0** as Riku Tono (2026), *Cosmological recombination radiation: testing annual modulation, the solar dipole and frequency differencing*.
-Zenodo. [10.5281/zenodo.25771194](https://doi.org/10.5281/zenodo.25771194).
+The [DOI for all versions](https://doi.org/10.5281/zenodo.25771193) opens the latest
+Zenodo record. To cite **v1.0.1**, use the version-specific DOI listed in the
+[GitHub release notes](https://github.com/Riku-Tono/crr/releases/tag/v1.0.1) or select v1.0.1
+in the Zenodo version history.
 
-The [GitHub release](https://github.com/Riku-Tono/crr/releases/tag/v1.0.0)
-and the [Zenodo record](https://zenodo.org/records/25771194) contain the
-same 33 files. The two ZIPs use different packaging. Compare the files
-inside each archive using its own `MANIFEST_SHA256.txt`.
+The GitHub and Zenodo ZIPs contain the same 33 files. Their packaging
+differs, so compare the extracted files using `MANIFEST_SHA256.txt`.
 
 With CPython 3.14.5, NumPy 2.5.0 and SciPy 1.18.0 on Windows x64, all 18
 tests passed. The five regenerated JSON records matched the reference

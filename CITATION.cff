@@ -5,11 +5,14 @@ title: "Cosmological recombination radiation: testing annual modulation, the sol
 authors:
   - family-names: Tono
     given-names: Riku
-version: "1.0.0"
-doi: "10.5281/zenodo.25771194"
+version: "1.0.1"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25771193"
+    description: "All versions of this software on Zenodo"
 date-released: "2026-12-29"
 repository-code: "https://github.com/Riku-Tono/crr"
-url: "https://github.com/Riku-Tono/crr/releases/tag/v1.0.0"
+url: "https://github.com/Riku-Tono/crr/releases/tag/v1.0.1"
 abstract: >-
   Can the Earth's orbital motion make cosmological recombination radiation (CRR)
   easier to measure? This software compares the annual Doppler signal, the solar
