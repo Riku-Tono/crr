@@ -1,7 +1,8 @@
 # Cosmological recombination radiation
 
-[![DOI](https://zenodo.org/badge/1328190647.svg)](https://zenodo.org/badge/latestdoi/1328190647)
-[Download the v1.0.0 ZIP](https://github.com/Riku-Tono/crr/releases/download/v1.0.0/crr-v1.0.0.zip) · [Reproduction guide](REPRODUCIBILITY.md) · [Citation](CITATION.cff)
+[![DOI 10.5281/zenodo.25771194](https://zenodo.org/badge/doi/10.5281/zenodo.25771194.svg)](https://doi.org/10.5281/zenodo.25771194)
+
+[GitHub ZIP](https://github.com/Riku-Tono/crr/releases/download/v1.0.0/crr-v1.0.0.zip) · [Zenodo ZIP](https://zenodo.org/records/25771194/files/Riku-Tono/crr-v1.0.0.zip?download=1) · [Reproduction guide](REPRODUCIBILITY.md) · [Citation](CITATION.cff)
 
 **Can Earth's orbital motion make cosmological recombination radiation (CRR) easier to measure?**
 In the model tested here, the annual Doppler signal reaches only **8.05%** of
@@ -578,6 +579,14 @@ Please cite the sources of the two input tables alongside this software.
 ---
 
 ## 10. Release verification
+
+**Cite v1.0.0** as Riku Tono (2026), *Cosmological recombination radiation: testing annual modulation, the solar dipole and frequency differencing*.
+Zenodo. [10.5281/zenodo.25771194](https://doi.org/10.5281/zenodo.25771194).
+
+The [GitHub release](https://github.com/Riku-Tono/crr/releases/tag/v1.0.0)
+and the [Zenodo record](https://zenodo.org/records/25771194) contain the
+same 33 files. The two ZIPs use different packaging. Compare the files
+inside each archive using its own `MANIFEST_SHA256.txt`.
 
 With CPython 3.14.5, NumPy 2.5.0 and SciPy 1.18.0 on Windows x64, all 18
 tests passed. The five regenerated JSON records matched the reference
