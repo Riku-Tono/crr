@@ -22,8 +22,9 @@ from pathlib import Path
 
 import numpy as np
 
-from annual_crr_fisher import planck_dbdt
-from solar_crr_parameter_fisher import (
+from . import CRRFAST_TABLE
+from .annual_crr_fisher import planck_dbdt
+from .solar_crr_parameter_fisher import (
     FIDUCIAL,
     PARAMETERS,
     binned_parameter_matrices,
@@ -257,11 +258,8 @@ def run(table_path: Path) -> dict[str, object]:
 
 
 def main() -> None:
-    default = Path(
-        "CRRfast_reference/CRRfast-main/CRRfast/table_Taylor_coeff_1.dat"
-    )
     parser = argparse.ArgumentParser()
-    parser.add_argument("--input", type=Path, default=default)
+    parser.add_argument("--input", type=Path, default=CRRFAST_TABLE)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     result = run(args.input)

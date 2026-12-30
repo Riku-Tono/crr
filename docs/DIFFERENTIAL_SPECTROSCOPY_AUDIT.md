@@ -28,7 +28,7 @@ booster.
 
 ## Fixed calculation
 
-- CRRfast logarithmic responses for `omega_b`, `Y_p`, `T_0`, `omega_cdm`, and
+- [CRRfast logarithmic responses](../data/CRRfast/table_Taylor_coeff_1.dat) for `omega_b`, `Y_p`, `T_0`, `omega_cdm`, and
   `N_eff`.
 - 20--600 GHz in 5 GHz bins: 116 channels and 115 adjacent differences.
 - Ten representative foreground/shape modes: synchrotron and index variation,
@@ -129,9 +129,12 @@ bandpass, beam, and offset errors.
 
 ## Reproduction
 
-See the [reproduction guide](REPRODUCIBILITY.md) for environment setup.
+[Calculation](../analysis/differential_spectroscopy_survival.py) · [Reference results](../results/differential_survival_results.json) · [Tests](../tests/test_differential_spectroscopy_survival.py)
+
+Follow the [reproduction guide](../REPRODUCIBILITY.md) to set up the environment.
+Run both commands from the repository root.
 
 ```sh
-python differential_spectroscopy_survival.py
+python -m analysis.differential_spectroscopy_survival
 python -m unittest -v
 ```

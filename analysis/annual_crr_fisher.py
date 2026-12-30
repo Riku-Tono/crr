@@ -24,6 +24,8 @@ from pathlib import Path
 import numpy as np
 from scipy.interpolate import CubicSpline
 
+from . import COSMOSPEC_TABLE
+
 
 C_KMS = 299_792.458
 BETA_SUN = 369.82 / C_KMS
@@ -219,7 +221,7 @@ def run(input_path: Path) -> dict[str, object]:
 
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("--input", type=Path, default=Path("DI_CRR.dat"))
+    parser.add_argument("--input", type=Path, default=COSMOSPEC_TABLE)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     result = run(args.input)

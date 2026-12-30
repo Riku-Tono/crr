@@ -1,12 +1,8 @@
-from pathlib import Path
 import unittest
 
 import numpy as np
 
-import bias_transfer_map as biasmap
-
-
-TABLE = Path("CRRfast_reference/CRRfast-main/CRRfast/table_Taylor_coeff_1.dat")
+from analysis import CRRFAST_TABLE, bias_transfer_map as biasmap
 
 
 class BiasTransferMapTests(unittest.TestCase):
@@ -21,7 +17,7 @@ class BiasTransferMapTests(unittest.TestCase):
         self.assertTrue(np.allclose(bias, 0.0))
 
     def test_map_has_fixed_scope_and_penalty(self):
-        result = biasmap.run(TABLE)
+        result = biasmap.run(CRRFAST_TABLE)
         self.assertEqual(result["channels"], 116)
         self.assertEqual(len(result["named_systematics"]), 8)
         for penalty in result["sigma_fsd_over_mono"].values():

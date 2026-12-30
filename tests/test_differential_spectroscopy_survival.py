@@ -1,12 +1,8 @@
-from pathlib import Path
 import unittest
 
 import numpy as np
 
-import differential_spectroscopy_survival as ds
-
-
-TABLE = Path("CRRfast_reference/CRRfast-main/CRRfast/table_Taylor_coeff_1.dat")
+from analysis import CRRFAST_TABLE, differential_spectroscopy_survival as ds
 
 
 class DifferentialSpectroscopyTests(unittest.TestCase):
@@ -17,13 +13,13 @@ class DifferentialSpectroscopyTests(unittest.TestCase):
         self.assertNotEqual(covariance[0, 1], 0.0)
 
     def test_offline_differencing_does_not_improve_information(self):
-        result = ds.run(TABLE)
+        result = ds.run(CRRFAST_TABLE)
         q = result["offline_fsd_ceiling"]["Q_mono_error_over_fsd_error"]
         for value in q.values():
             self.assertLessEqual(value, 1.0 + 1e-8)
 
     def test_output_thresholds_are_well_formed(self):
-        result = ds.run(TABLE)
+        result = ds.run(CRRFAST_TABLE)
         self.assertEqual(result["channels"], 116)
         families = result["optimistic_hardware_fsd"]["families"]
         self.assertEqual(

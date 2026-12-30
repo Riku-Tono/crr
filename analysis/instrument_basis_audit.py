@@ -16,14 +16,15 @@ from pathlib import Path
 import numpy as np
 from numpy.polynomial.legendre import Legendre
 
-from annual_crr_fisher import planck_dbdt
-from bias_transfer_map import bias_transfer, finite_ratio, required_amplitude
-from differential_spectroscopy_survival import (
+from . import CRRFAST_TABLE
+from .annual_crr_fisher import planck_dbdt
+from .bias_transfer_map import bias_transfer, finite_ratio, required_amplitude
+from .differential_spectroscopy_survival import (
     adjacent_difference,
     foreground_basis,
     planck_intensity,
 )
-from solar_crr_parameter_fisher import (
+from .solar_crr_parameter_fisher import (
     PARAMETERS,
     binned_parameter_matrices,
     load_crrfast_responses,
@@ -270,7 +271,7 @@ def run(table_path: Path) -> dict[str, object]:
     )
 
     return {
-        "preregistration": "INSTRUMENT_BASIS_PREREGISTRATION.md",
+        "preregistration": "docs/INSTRUMENT_BASIS_PREREGISTRATION.md",
         "input": str(table_path),
         "instrument_model": "PIXIE-like nulling FTS basis on retained forecast grid",
         "band_ghz": [20.0, 600.0],
@@ -323,11 +324,8 @@ def json_safe(value):
 
 
 def main() -> None:
-    default = Path(
-        "CRRfast_reference/CRRfast-main/CRRfast/table_Taylor_coeff_1.dat"
-    )
     parser = argparse.ArgumentParser()
-    parser.add_argument("--input", type=Path, default=default)
+    parser.add_argument("--input", type=Path, default=CRRFAST_TABLE)
     parser.add_argument("--output", type=Path)
     args = parser.parse_args()
     result = run(args.input)

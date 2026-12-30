@@ -14,7 +14,7 @@ effective noise after foreground and systematic marginalization.
 ## Fixed calculation
 
 - Input: the public 6840-row CosmoSpec standard-LCDM CRR spectrum in
-  `DI_CRR.dat`.
+  [`DI_CRR.dat`](../data/DI_CRR.dat).
 - Doppler spectrum: `D(nu) = 3 S(nu) - dS/dln(nu)`.
 - Velocities: `beta_sun = 1.23359e-3`, `beta_earth = 9.93354e-5`.
 - Geometry: uniform full-sky/full-year coverage, giving RMS angular factor
@@ -73,9 +73,12 @@ demonstrate the required order-of-magnitude covariance advantage.
 
 ## Reproduction
 
-See the [reproduction guide](REPRODUCIBILITY.md) for environment setup.
+[Calculation](../analysis/annual_crr_fisher.py) · [Reference results](../results/results.json) · [Tests](../tests/test_annual_crr_fisher.py)
+
+Follow the [reproduction guide](../REPRODUCIBILITY.md) to set up the environment.
+Run both commands from the repository root.
 
 ```sh
-python annual_crr_fisher.py
+python -m analysis.annual_crr_fisher
 python -m unittest -v
 ```

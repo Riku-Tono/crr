@@ -98,17 +98,17 @@ detector temporal response, frequency metrology, or FTS apodization.
 
 ## Reproduction record
 
-The following files are in the package root.
+- [Preregistration](INSTRUMENT_BASIS_PREREGISTRATION.md), frozen before the first result
+- [CRRfast Taylor table](../data/CRRfast/table_Taylor_coeff_1.dat)
+- [Calculation](../analysis/instrument_basis_audit.py)
+- [Reference results for all templates](../results/instrument_basis_results.json)
+- [Validation tests](../tests/test_instrument_basis_audit.py)
 
-- `INSTRUMENT_BASIS_PREREGISTRATION.md` -- frozen before the first result;
-- `instrument_basis_audit.py` -- calculation;
-- `instrument_basis_results.json` -- all template-level numbers;
-- `test_instrument_basis_audit.py` -- new validation tests.
-
-See the [reproduction guide](REPRODUCIBILITY.md) for environment setup.
+Follow the [reproduction guide](../REPRODUCIBILITY.md) to set up the environment.
+Run both commands from the repository root.
 
 ```sh
-python instrument_basis_audit.py
+python -m analysis.instrument_basis_audit
 python -m unittest -v
 ```
 

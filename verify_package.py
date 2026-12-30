@@ -15,12 +15,18 @@ import unittest
 
 ROOT = Path(__file__).resolve().parent
 CALCULATIONS = [
-    ("annual_crr_fisher.py", "results.json"),
-    ("solar_crr_parameter_fisher.py", "solar_parameter_results.json"),
-    ("differential_spectroscopy_survival.py", "differential_survival_results.json"),
-    ("bias_transfer_map.py", "bias_transfer_results.json"),
-    ("instrument_basis_audit.py", "instrument_basis_results.json"),
+    ("analysis.annual_crr_fisher", "results.json"),
+    ("analysis.solar_crr_parameter_fisher", "solar_parameter_results.json"),
+    ("analysis.differential_spectroscopy_survival", "differential_survival_results.json"),
+    ("analysis.bias_transfer_map", "bias_transfer_results.json"),
+    ("analysis.instrument_basis_audit", "instrument_basis_results.json"),
 ]
+ARCHIVED_INPUTS = {
+    "DI_CRR.dat": "data/DI_CRR.dat",
+    "CRRfast_reference/CRRfast-main/CRRfast/table_Taylor_coeff_1.dat": (
+        "data/CRRfast/table_Taylor_coeff_1.dat"
+    ),
+}
 
 
 def check_files() -> None:
@@ -47,26 +53,37 @@ def scientific_record(path: Path) -> dict:
     return record
 
 
+def reference_record(name: str) -> dict:
+    """Translate the archived v1.0.1 paths without altering the saved JSON."""
+    record = scientific_record(ROOT / "results" / name)
+    record["input"] = ARCHIVED_INPUTS[record["input"]]
+    if "preregistration" in record:
+        record["preregistration"] = "docs/" + record["preregistration"]
+    return record
+
+
 def main() -> int:
     os.chdir(ROOT)
     check_files()
-    suite = unittest.defaultTestLoader.discover(str(ROOT), pattern="test_*.py")
+    suite = unittest.defaultTestLoader.discover(
+        str(ROOT / "tests"), top_level_dir=str(ROOT)
+    )
     result = unittest.TextTestRunner(stream=sys.stdout, verbosity=2).run(suite)
     if not result.wasSuccessful() or result.testsRun != 18 or result.skipped:
         print("Expected 18 passing tests with no skips.", file=sys.stderr)
         return 1
 
     with tempfile.TemporaryDirectory(prefix="crr_verify_") as tmp:
-        for script, name in CALCULATIONS:
+        for module, name in CALCULATIONS:
             generated = Path(tmp) / name
             subprocess.run(
-                [sys.executable, "-B", "-X", "utf8", script, "--output", str(generated)],
+                [sys.executable, "-B", "-X", "utf8", "-m", module, "--output", str(generated)],
                 cwd=ROOT,
                 check=True,
                 creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
                 stdout=subprocess.DEVNULL,
             )
-            if scientific_record(generated) != scientific_record(ROOT / name):
+            if scientific_record(generated) != reference_record(name):
                 print(f"MISMATCH: {name} (see REPRODUCIBILITY.md)", file=sys.stderr)
                 return 1
             print(f"MATCH: {name}", flush=True)

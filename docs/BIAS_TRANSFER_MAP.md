@@ -25,16 +25,19 @@ The period/phase scan also found large cancellation points for `omega_b` and `Y_
 
 ## Scope and limits
 
-This is a linearized Fisher calculation using the public CRRfast Taylor table, ten foreground nuisance modes, and exact covariance propagation through adjacent-channel differencing. The FSD data are constructed from the same monopole channels, so the result demonstrates a robustness projection against a particular spectral error shape; it is not an independent replication channel and it is not a measured instrument error budget.
+This is a linearized Fisher calculation using the public [CRRfast Taylor table](../data/CRRfast/table_Taylor_coeff_1.dat), ten foreground nuisance modes, and exact covariance propagation through adjacent-channel differencing. The FSD data are constructed from the same monopole channels, so the result demonstrates a robustness projection against a particular spectral error shape; it is not an independent replication channel and it is not a measured instrument error budget.
 
 The next falsification step is narrow: replace the idealized logarithmic gain-slope template with a preregistered gain/bandpass error basis from one concrete spectrometer design. The survivor remains alive only if the tenfold reduction persists over that basis without tuning the error shape to `omega_cdm`.
 
 ## Reproduction
 
-See the [reproduction guide](REPRODUCIBILITY.md) for environment setup.
+[Calculation](../analysis/bias_transfer_map.py) · [Reference results](../results/bias_transfer_results.json) · [Tests](../tests/test_bias_transfer_map.py)
+
+Follow the [reproduction guide](../REPRODUCIBILITY.md) to set up the environment.
+Run both commands from the repository root.
 
 ```sh
-python bias_transfer_map.py
+python -m analysis.bias_transfer_map
 python -m unittest -v
 ```
 

@@ -1,18 +1,14 @@
 import unittest
-from pathlib import Path
 
 import numpy as np
 
-import instrument_basis_audit as audit
-
-
-TABLE = Path("CRRfast_reference/CRRfast-main/CRRfast/table_Taylor_coeff_1.dat")
+from analysis import CRRFAST_TABLE, instrument_basis_audit as audit
 
 
 class InstrumentBasisAuditTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.result = audit.run(TABLE)
+        cls.result = audit.run(CRRFAST_TABLE)
 
     def test_preregistered_template_counts(self):
         self.assertEqual(self.result["template_count"], 47)

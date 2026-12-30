@@ -25,7 +25,7 @@ responses.
 
 ## Fixed setup
 
-- Public CRRfast fiducial table `table_Taylor_coeff_1.dat`, 4828 frequencies.
+- Public CRRfast fiducial table [`table_Taylor_coeff_1.dat`](../data/CRRfast/table_Taylor_coeff_1.dat), 4828 frequencies.
 - Parameters jointly fitted as logarithmic responses `p dI/dp`.
 - Solar-dipole response `beta_sun [3g - dg/dln(nu)] / sqrt(3)`.
 - Equal white noise per effective sample before the stated nuisance projection.
@@ -86,9 +86,12 @@ does not reach that threshold, the broader kinematic-CRR advantage is rejected.
 
 ## Reproduction
 
-See the [reproduction guide](REPRODUCIBILITY.md) for environment setup.
+[Calculation](../analysis/solar_crr_parameter_fisher.py) · [Reference results](../results/solar_parameter_results.json) · [Tests](../tests/test_solar_crr_parameter_fisher.py)
+
+Follow the [reproduction guide](../REPRODUCIBILITY.md) to set up the environment.
+Run both commands from the repository root.
 
 ```sh
-python solar_crr_parameter_fisher.py
+python -m analysis.solar_crr_parameter_fisher
 python -m unittest -v
 ```
